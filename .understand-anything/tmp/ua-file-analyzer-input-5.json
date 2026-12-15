@@ -1,0 +1,8 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": "VeggieAlly/db/migrations/001_create_published_menus.sql", "language": "sql", "sizeLines": 54, "fileCategory": "code"},
+    {"path": "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql", "language": "sql", "sizeLines": 28, "fileCategory": "code"}
+  ],
+  "batchImportData": {}
+}

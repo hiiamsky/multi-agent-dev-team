@@ -1,0 +1,58 @@
+{
+  "batchIndex": 6,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": ".github/agents/backend-pg.agent.md",
+      "language": "markdown",
+      "sizeLines": 107,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/dba.agent.md",
+      "language": "markdown",
+      "sizeLines": 110,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/e2e-test.agent.md",
+      "language": "markdown",
+      "sizeLines": 132,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/frontend-pg.agent.md",
+      "language": "markdown",
+      "sizeLines": 86,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/orchestrator.agent.md",
+      "language": "markdown",
+      "sizeLines": 180,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/qa-qc.agent.md",
+      "language": "markdown",
+      "sizeLines": 146,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/sa-sd.agent.md",
+      "language": "markdown",
+      "sizeLines": 105,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    ".github/agents/backend-pg.agent.md": [],
+    ".github/agents/dba.agent.md": [],
+    ".github/agents/e2e-test.agent.md": [],
+    ".github/agents/frontend-pg.agent.md": [],
+    ".github/agents/orchestrator.agent.md": [],
+    ".github/agents/qa-qc.agent.md": [],
+    ".github/agents/sa-sd.agent.md": []
+  },
+  "neighborMap": {}
+}

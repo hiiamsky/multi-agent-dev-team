@@ -1,0 +1,9 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": ".github/skills/threat-model-analyst/references/analysis-principles.md", "language": "markdown", "sizeLines": 90, "fileCategory": "docs"},
+    {"path": ".github/skills/threat-model-analyst/references/diagram-conventions.md", "language": "markdown", "sizeLines": 110, "fileCategory": "docs"},
+    {"path": ".github/skills/threat-model-analyst/references/incremental-orchestrator.md", "language": "markdown", "sizeLines": 75, "fileCategory": "docs"}
+  ],
+  "batchImportData": {}
+}

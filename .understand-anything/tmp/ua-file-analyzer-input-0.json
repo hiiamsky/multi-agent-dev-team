@@ -1,0 +1,10 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": "VeggieAlly/Directory.Build.props", "language": "props", "sizeLines": 15, "fileCategory": "config"},
+    {"path": "VeggieAlly/VeggieAlly.slnx", "language": "slnx", "sizeLines": 21, "fileCategory": "config"},
+    {"path": "VeggieAlly/.gitignore", "language": "gitignore", "sizeLines": 28, "fileCategory": "config"},
+    {"path": "VeggieAlly/README.md", "language": "markdown", "sizeLines": 44, "fileCategory": "docs"}
+  ],
+  "batchImportData": []
+}

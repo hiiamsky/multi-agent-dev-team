@@ -1,0 +1,9 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md", "language": "markdown", "sizeLines": 130, "fileCategory": "docs"},
+    {"path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md", "language": "markdown", "sizeLines": 110, "fileCategory": "docs"},
+    {"path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md", "language": "markdown", "sizeLines": 95, "fileCategory": "docs"}
+  ],
+  "batchImportData": {}
+}

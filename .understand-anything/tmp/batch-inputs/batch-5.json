@@ -1,0 +1,23 @@
+{
+  "batchIndex": 5,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "language": "sql",
+      "sizeLines": 56,
+      "fileCategory": "data"
+    },
+    {
+      "path": "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql",
+      "language": "sql",
+      "sizeLines": 73,
+      "fileCategory": "data"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/db/migrations/001_create_published_menus.sql": [],
+    "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql": []
+  },
+  "neighborMap": {}
+}

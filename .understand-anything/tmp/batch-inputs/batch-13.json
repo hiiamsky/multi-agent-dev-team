@@ -1,0 +1,86 @@
+{
+  "batchIndex": 13,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "docs/specs/P1-001-project-skeleton-spec.md",
+      "language": "markdown",
+      "sizeLines": 728,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P1-002-003-incremental-spec.md",
+      "language": "markdown",
+      "sizeLines": 190,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-001-sk-plugins-validation-spec.md",
+      "language": "markdown",
+      "sizeLines": 217,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-001-test-plan.md",
+      "language": "markdown",
+      "sizeLines": 48,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-002-flex-message-spec.md",
+      "language": "markdown",
+      "sizeLines": 136,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-003-audio-stt-spec.md",
+      "language": "markdown",
+      "sizeLines": 204,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P3-001-redis-draft-dual-correction-spec.md",
+      "language": "markdown",
+      "sizeLines": 821,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P3-002-publish-inventory-spec.md",
+      "language": "markdown",
+      "sizeLines": 632,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P3-003-liff-vue3-frontend-spec.md",
+      "language": "markdown",
+      "sizeLines": 469,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/feature-40-redis-cache-strategy.md",
+      "language": "markdown",
+      "sizeLines": 517,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/p4-001-seed-integration-test-blueprint.md",
+      "language": "markdown",
+      "sizeLines": 627,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "docs/specs/P1-001-project-skeleton-spec.md": [],
+    "docs/specs/P1-002-003-incremental-spec.md": [],
+    "docs/specs/P2-001-sk-plugins-validation-spec.md": [],
+    "docs/specs/P2-001-test-plan.md": [],
+    "docs/specs/P2-002-flex-message-spec.md": [],
+    "docs/specs/P2-003-audio-stt-spec.md": [],
+    "docs/specs/P3-001-redis-draft-dual-correction-spec.md": [],
+    "docs/specs/P3-002-publish-inventory-spec.md": [],
+    "docs/specs/P3-003-liff-vue3-frontend-spec.md": [],
+    "docs/specs/feature-40-redis-cache-strategy.md": [],
+    "docs/specs/p4-001-seed-integration-test-blueprint.md": []
+  },
+  "neighborMap": {}
+}

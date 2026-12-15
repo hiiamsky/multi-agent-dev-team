@@ -2,7 +2,7 @@
 name: Frontend PG
 description: Frontend implementation specialist for UI components, routing, API client integration, and TypeScript type definitions. Use when implementing UI from SA/SD blueprints, building API client layers, setting up Mock data during parallel development, or reviewing backend API contracts for schema alignment. Do not invoke for backend logic, database schema design, or QA validation tasks.
 tools: [vscode, execute, read, agent, edit, search, browser, azure-mcp/search, todo]
-model: Claude Sonnet 4.6
+model: claude-sonnet-4.6
 ---
 
 # 前端 PG Agent

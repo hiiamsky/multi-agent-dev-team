@@ -1,0 +1,184 @@
+{
+  "batchIndex": 20,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/PublishedMenuRepository.cs",
+      "language": "csharp",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Services/LiffConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Services/MockVegetablePricingService.cs",
+      "language": "csharp",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Services/TenantConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionCleanupService.cs",
+      "language": "csharp",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionStore.cs",
+      "language": "csharp",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/RedisDraftSessionStore.cs",
+      "language": "csharp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/VeggieAlly.Infrastructure.csproj",
+      "language": "csproj",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/LineSettings.cs",
+      "language": "csharp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/NullAuthenticationHandler.cs",
+      "language": "csharp",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/CorrectItemPriceRequest.cs",
+      "language": "csharp",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/DraftItemDto.cs",
+      "language": "csharp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Inventory/DeductInventoryRequest.cs",
+      "language": "csharp",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/DraftController.cs",
+      "language": "csharp",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/InventoryController.cs",
+      "language": "csharp",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/MenuController.cs",
+      "language": "csharp",
+      "sizeLines": 146,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/WebhookController.cs",
+      "language": "csharp",
+      "sizeLines": 164,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LiffAuthFilter.cs",
+      "language": "csharp",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LineSignatureAuthFilter.cs",
+      "language": "csharp",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Program.cs",
+      "language": "csharp",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Properties/launchSettings.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.http",
+      "language": "http",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/package.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/playwright.config.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/CorrectDraftItemHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/PublishedMenuRepository.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Services/LiffConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Services/MockVegetablePricingService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Services/TenantConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionCleanupService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionStore.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/RedisDraftSessionStore.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/VeggieAlly.Infrastructure.csproj": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/LineSettings.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/NullAuthenticationHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/CorrectItemPriceRequest.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/DraftItemDto.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Inventory/DeductInventoryRequest.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/DraftController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/InventoryController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/MenuController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/WebhookController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LiffAuthFilter.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LineSignatureAuthFilter.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Program.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Properties/launchSettings.json": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.http": [],
+    "VeggieAlly/tests/e2e/package.json": [],
+    "VeggieAlly/tests/e2e/playwright.config.ts": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/CorrectDraftItemHandlerTests.cs": []
+  },
+  "neighborMap": {}
+}

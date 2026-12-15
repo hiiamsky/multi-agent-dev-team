@@ -1,0 +1,44 @@
+{
+  "batchIndex": 12,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "docs/baseline-pilot.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/baseline.md",
+      "language": "markdown",
+      "sizeLines": 72,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/code-review-report.md",
+      "language": "markdown",
+      "sizeLines": 348,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/e2e-test-plan.md",
+      "language": "markdown",
+      "sizeLines": 104,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/verification-report.md",
+      "language": "markdown",
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "docs/baseline-pilot.md": [],
+    "docs/baseline.md": [],
+    "docs/code-review-report.md": [],
+    "docs/e2e-test-plan.md": [],
+    "docs/verification-report.md": []
+  },
+  "neighborMap": {}
+}

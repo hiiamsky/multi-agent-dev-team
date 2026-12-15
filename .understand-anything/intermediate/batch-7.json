@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "document:.github/skills/security-baseline/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".github/skills/security-baseline/SKILL.md",
+      "summary": "跨 Agent 共用安全基線 Skill 文件，定義五大核心原則、三層 OWASP 規則的呼叫時機、缺陷分級矩陣與斷鏈防護規則，是 multi-agent 團隊的安全真理來源。",
+      "tags": ["documentation", "security", "policy", "cross-cutting", "governance"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.github/skills/security-baseline/owasp-api-top10.md",
+      "type": "document",
+      "name": "owasp-api-top10.md",
+      "filePath": ".github/skills/security-baseline/owasp-api-top10.md",
+      "summary": "OWASP API Security Top 10:2023 完整規範文件，涵蓋 BOLA、Broken Authentication、Mass Assignment、SSRF 等十大 API 威脅的威脅定義、後端實作規範與 QA/QC 驗證要求。",
+      "tags": ["documentation", "security", "api-schema", "owasp", "backend-guideline"],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.github/skills/security-baseline/owasp-llm-top10.md",
+      "type": "document",
+      "name": "owasp-llm-top10.md",
+      "filePath": ".github/skills/security-baseline/owasp-llm-top10.md",
+      "summary": "OWASP Top 10 for LLM Applications:2025 完整規範文件，特別針對本 multi-agent 系統設計 Excessive Agency 對策，涵蓋 Prompt Injection、Sensitive Disclosure、Supply Chain 等十大 LLM 威脅。",
+      "tags": ["documentation", "security", "owasp", "llm", "agent-governance"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:.github/skills/security-baseline/owasp-api-top10.md",
+      "target": "document:.github/skills/security-baseline/SKILL.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:.github/skills/security-baseline/owasp-llm-top10.md",
+      "target": "document:.github/skills/security-baseline/SKILL.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

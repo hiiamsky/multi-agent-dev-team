@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "id": "file:VeggieAlly/liff-app/src/router.ts",
+      "type": "file",
+      "name": "router.ts",
+      "filePath": "VeggieAlly/liff-app/src/router.ts",
+      "summary": "Vue Router configuration with hash history, defining a root redirect to /menu and routes for the numpad price-correction and today menu pages.",
+      "tags": ["routing", "entry-point", "vue-router"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "type": "file",
+      "name": "NumPadPage.vue",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue"
+    },
+    {
+      "id": "file:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "type": "file",
+      "name": "TodayMenuPage.vue",
+      "filePath": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:validateQueryParams",
+      "type": "function",
+      "name": "validateQueryParams",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [114, 133],
+      "summary": "Validates required URL query parameters (itemId as 32-char hex, field as buy_price or sell_price) and sets validationError on failure.",
+      "tags": ["validation", "query-params"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:loadItemInfo",
+      "type": "function",
+      "name": "loadItemInfo",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [136, 158],
+      "summary": "Reads item name and current price from URL query string to populate the itemInfo display state.",
+      "tags": ["data-loading", "state-init"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleInput",
+      "type": "function",
+      "name": "handleInput",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [161, 181],
+      "summary": "Processes numeric keypad input with guards against leading zeros and 5-digit overflow; handles '00' special key.",
+      "tags": ["input-handling", "ui"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleBackspace",
+      "type": "function",
+      "name": "handleBackspace",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [183, 187],
+      "summary": "Removes the last digit from the input value when the backspace key is pressed.",
+      "tags": ["input-handling", "ui"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleSubmit",
+      "type": "function",
+      "name": "handleSubmit",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [190, 237],
+      "summary": "Submits a price correction request via PATCH to /api/draft/item/:itemId, handles success/warning/error toast feedback, and closes the LIFF window on success.",
+      "tags": ["api-call", "form-submit", "error-handling"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleCancel",
+      "type": "function",
+      "name": "handleCancel",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [240, 242],
+      "summary": "Cancels the price correction operation and closes the LIFF window.",
+      "tags": ["cancel", "ui"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue:loadMenu",
+      "type": "function",
+      "name": "loadMenu",
+      "filePath": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "lineRange": [107, 154],
+      "summary": "Fetches today's menu from /api/menu/today, transforms the response into OrderItem format with zero quantities, and handles NOT_FOUND/UNAUTHORIZED error states.",
+      "tags": ["api-call", "data-loading", "state-init"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue:handleSubmitOrder",
+      "type": "function",
+      "name": "handleSubmitOrder",
+      "filePath": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "lineRange": [165, 245],
+      "summary": "Submits an order using all-or-nothing sequential PATCH calls to /api/menu/inventory for each item; handles CONFLICT (out of stock) and shows partial-success or failure feedback.",
+      "tags": ["api-call", "order-submission", "error-handling"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue:formatDate",
+      "type": "function",
+      "name": "formatDate",
+      "filePath": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "lineRange": [96, 104],
+      "summary": "Formats a date string to zh-TW locale with year, month, day, and short weekday.",
+      "tags": ["utility", "date-formatting"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue:handleQtyChange",
+      "type": "function",
+      "name": "handleQtyChange",
+      "filePath": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "lineRange": [157, 162],
+      "summary": "Updates an item's orderQty bounded by [0, remaining_qty] when a child MenuItem emits qty-change.",
+      "tags": ["state-update", "event-handler"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "type": "routes",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "type": "routes",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

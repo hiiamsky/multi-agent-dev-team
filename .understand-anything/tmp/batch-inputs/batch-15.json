@@ -1,0 +1,184 @@
+{
+  "batchIndex": 15,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": ".claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".github/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 201,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "language": "yaml",
+      "sizeLines": 136,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".github/skills/agent-handoff-contract/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 162,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/bdd-conventions/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 219,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/bdd-coverage-checker/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 160,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/blueprint-review-gate/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-api-controller/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 734,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-audit-trail/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 834,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-clean-architecture/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 597,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-cqrs-command/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 605,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-cqrs-query/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 708,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-dapper-query/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 322,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-domain-entity/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 747,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-domain-events/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 780,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-ef-core-configuration/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 673,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-email-aws-ses/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 677,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-email-sendgrid/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 362,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-fluent-validation/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 696,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-health-checks/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 211,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-integration-testing/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 898,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-jwt-authentication/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 1210,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-outbox-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 710,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-permission-authorization/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 757,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-pipeline-behaviors/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 806,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    ".claude/settings.local.json": [],
+    ".github/AGENTS.md": [],
+    ".github/ISSUE_TEMPLATE/feature.yml": [],
+    ".github/skills/agent-handoff-contract/SKILL.md": [],
+    ".github/skills/bdd-conventions/SKILL.md": [],
+    ".github/skills/bdd-coverage-checker/SKILL.md": [],
+    ".github/skills/blueprint-review-gate/SKILL.md": [],
+    ".github/skills/dotnet-api-controller/SKILL.md": [],
+    ".github/skills/dotnet-audit-trail/SKILL.md": [],
+    ".github/skills/dotnet-clean-architecture/SKILL.md": [],
+    ".github/skills/dotnet-cqrs-command/SKILL.md": [],
+    ".github/skills/dotnet-cqrs-query/SKILL.md": [],
+    ".github/skills/dotnet-dapper-query/SKILL.md": [],
+    ".github/skills/dotnet-domain-entity/SKILL.md": [],
+    ".github/skills/dotnet-domain-events/SKILL.md": [],
+    ".github/skills/dotnet-ef-core-configuration/SKILL.md": [],
+    ".github/skills/dotnet-email-aws-ses/SKILL.md": [],
+    ".github/skills/dotnet-email-sendgrid/SKILL.md": [],
+    ".github/skills/dotnet-fluent-validation/SKILL.md": [],
+    ".github/skills/dotnet-health-checks/SKILL.md": [],
+    ".github/skills/dotnet-integration-testing/SKILL.md": [],
+    ".github/skills/dotnet-jwt-authentication/SKILL.md": [],
+    ".github/skills/dotnet-outbox-pattern/SKILL.md": [],
+    ".github/skills/dotnet-permission-authorization/SKILL.md": [],
+    ".github/skills/dotnet-pipeline-behaviors/SKILL.md": []
+  },
+  "neighborMap": {}
+}

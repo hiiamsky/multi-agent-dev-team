@@ -1,0 +1,522 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "testAuthHeaders",
+          "startLine": 34,
+          "endLine": 46,
+          "params": [
+            "tenantId",
+            "userId",
+            "displayName"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "E2E_TENANT_ID",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "E2E_NO_MENU_TENANT_ID",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "E2E_LINE_USER_ID",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "E2E_DISPLAY_NAME",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "testAuthHeaders",
+          "line": 34,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 463,
+      "nonEmptyLines": 429,
+      "functions": [
+        {
+          "name": "getPool",
+          "startLine": 41,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "getRedis",
+          "startLine": 60,
+          "endLine": 72,
+          "params": []
+        },
+        {
+          "name": "closeDatabasePool",
+          "startLine": 77,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "todayTaiwan",
+          "startLine": 92,
+          "endLine": 97,
+          "params": []
+        },
+        {
+          "name": "flushTenantMenuCache",
+          "startLine": 103,
+          "endLine": 112,
+          "params": [
+            "tenantId",
+            "date"
+          ]
+        },
+        {
+          "name": "resetAndSeedTestData",
+          "startLine": 120,
+          "endLine": 191,
+          "params": []
+        },
+        {
+          "name": "getItemRemainingQty",
+          "startLine": 199,
+          "endLine": 206,
+          "params": [
+            "itemId"
+          ]
+        },
+        {
+          "name": "seedDraftToRedis",
+          "startLine": 264,
+          "endLine": 338,
+          "params": [
+            "tenantId",
+            "userId",
+            "today"
+          ]
+        },
+        {
+          "name": "clearPublishedMenusForTenant",
+          "startLine": 358,
+          "endLine": 406,
+          "params": [
+            "tenantId"
+          ]
+        },
+        {
+          "name": "getPublishedMenuByTenantAndDate",
+          "startLine": 416,
+          "endLine": 426,
+          "params": [
+            "tenantId",
+            "date"
+          ]
+        },
+        {
+          "name": "getPublishedItemsByMenuId",
+          "startLine": 435,
+          "endLine": 443,
+          "params": [
+            "menuId"
+          ]
+        },
+        {
+          "name": "countPublishedMenusForTenantAndDate",
+          "startLine": 453,
+          "endLine": 463,
+          "params": [
+            "tenantId",
+            "date"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SEED_MENU_ID",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "SEED_ITEM_1_ID",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "SEED_ITEM_2_ID",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "SEED_ITEM_1_INITIAL_QTY",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SEED_ITEM_2_INITIAL_QTY",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "closeDatabasePool",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "todayTaiwan",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "resetAndSeedTestData",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "getItemRemainingQty",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "seedDraftToRedis",
+          "line": 264,
+          "isDefault": false
+        },
+        {
+          "name": "clearPublishedMenusForTenant",
+          "line": 358,
+          "isDefault": false
+        },
+        {
+          "name": "getPublishedMenuByTenantAndDate",
+          "line": 416,
+          "isDefault": false
+        },
+        {
+          "name": "getPublishedItemsByMenuId",
+          "line": 435,
+          "isDefault": false
+        },
+        {
+          "name": "countPublishedMenusForTenantAndDate",
+          "line": 453,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getPool",
+          "callee": "Number",
+          "lineNumber": 45
+        },
+        {
+          "caller": "getRedis",
+          "callee": "Number",
+          "lineNumber": 64
+        },
+        {
+          "caller": "closeDatabasePool",
+          "callee": "_pool.end",
+          "lineNumber": 79
+        },
+        {
+          "caller": "closeDatabasePool",
+          "callee": "_redis.disconnect",
+          "lineNumber": 83
+        },
+        {
+          "caller": "todayTaiwan",
+          "callee": "now.getTime",
+          "lineNumber": 95
+        },
+        {
+          "caller": "todayTaiwan",
+          "callee": "new Date(taiwanMs).toISOString().slice",
+          "lineNumber": 96
+        },
+        {
+          "caller": "todayTaiwan",
+          "callee": "new Date(taiwanMs).toISOString",
+          "lineNumber": 96
+        },
+        {
+          "caller": "flushTenantMenuCache",
+          "callee": "getRedis",
+          "lineNumber": 104
+        },
+        {
+          "caller": "flushTenantMenuCache",
+          "callee": "redis.connect().catch",
+          "lineNumber": 106
+        },
+        {
+          "caller": "flushTenantMenuCache",
+          "callee": "redis.connect",
+          "lineNumber": 106
+        },
+        {
+          "caller": "flushTenantMenuCache",
+          "callee": "redis.del",
+          "lineNumber": 108
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "todayTaiwan",
+          "lineNumber": 121
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "flushTenantMenuCache",
+          "lineNumber": 124
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "getPool().connect",
+          "lineNumber": 127
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "getPool",
+          "lineNumber": 127
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 129
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 132
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 137
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 145
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 165
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 184
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.query",
+          "lineNumber": 186
+        },
+        {
+          "caller": "resetAndSeedTestData",
+          "callee": "client.release",
+          "lineNumber": 189
+        },
+        {
+          "caller": "getItemRemainingQty",
+          "callee": "await getPool().query",
+          "lineNumber": 200
+        },
+        {
+          "caller": "getItemRemainingQty",
+          "callee": "getPool",
+          "lineNumber": 200
+        },
+        {
+          "caller": "getItemRemainingQty",
+          "callee": "Number",
+          "lineNumber": 205
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "todayTaiwan",
+          "lineNumber": 267
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "getRedis",
+          "lineNumber": 269
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "redis.connect().catch",
+          "lineNumber": 270
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "redis.connect",
+          "lineNumber": 270
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "new Date().toISOString",
+          "lineNumber": 273
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "redis.set",
+          "lineNumber": 337
+        },
+        {
+          "caller": "seedDraftToRedis",
+          "callee": "JSON.stringify",
+          "lineNumber": 337
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "getPool().connect",
+          "lineNumber": 360
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "getPool",
+          "lineNumber": 360
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "client.query",
+          "lineNumber": 362
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "client.query",
+          "lineNumber": 365
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "client.query",
+          "lineNumber": 371
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "client.query",
+          "lineNumber": 376
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "client.query",
+          "lineNumber": 378
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "client.release",
+          "lineNumber": 381
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "getRedis",
+          "lineNumber": 385
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "redis.connect().catch",
+          "lineNumber": 387
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "redis.connect",
+          "lineNumber": 387
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "redis.scan",
+          "lineNumber": 392
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "redis.del",
+          "lineNumber": 397
+        },
+        {
+          "caller": "clearPublishedMenusForTenant",
+          "callee": "console.error",
+          "lineNumber": 403
+        },
+        {
+          "caller": "getPublishedMenuByTenantAndDate",
+          "callee": "await getPool().query",
+          "lineNumber": 420
+        },
+        {
+          "caller": "getPublishedMenuByTenantAndDate",
+          "callee": "getPool",
+          "lineNumber": 420
+        },
+        {
+          "caller": "getPublishedItemsByMenuId",
+          "callee": "await getPool().query",
+          "lineNumber": 438
+        },
+        {
+          "caller": "getPublishedItemsByMenuId",
+          "callee": "getPool",
+          "lineNumber": 438
+        },
+        {
+          "caller": "countPublishedMenusForTenantAndDate",
+          "callee": "await getPool().query",
+          "lineNumber": 457
+        },
+        {
+          "caller": "countPublishedMenusForTenantAndDate",
+          "callee": "getPool",
+          "lineNumber": 457
+        },
+        {
+          "caller": "countPublishedMenusForTenantAndDate",
+          "callee": "Number",
+          "lineNumber": 462
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 14,
+        "functionCount": 12,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 200,
+      "nonEmptyLines": 177,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

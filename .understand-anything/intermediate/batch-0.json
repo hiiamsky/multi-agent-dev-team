@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "config:VeggieAlly/Directory.Build.props",
+      "type": "config",
+      "name": "Directory.Build.props",
+      "filePath": "VeggieAlly/Directory.Build.props",
+      "summary": "Shared MSBuild properties for all VeggieAlly .NET projects: targets .NET 10.0, enables nullable and implicit usings, and treats warnings as errors.",
+      "tags": ["configuration", "build-system", "dotnet"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:VeggieAlly/VeggieAlly.slnx",
+      "type": "config",
+      "name": "VeggieAlly.slnx",
+      "filePath": "VeggieAlly/VeggieAlly.slnx",
+      "summary": "Solution cross-file describing the VeggieAlly project structure with four source projects and one test project under /src/ and /tests/ folders.",
+      "tags": ["configuration", "project-structure", "solution"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:VeggieAlly/.gitignore",
+      "type": "config",
+      "name": ".gitignore",
+      "filePath": "VeggieAlly/.gitignore",
+      "summary": "Git ignore rules for the VeggieAlly .NET + Vue project, excluding build artifacts, IDE files, environment secrets, and OS metadata.",
+      "tags": ["configuration", "development"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:VeggieAlly/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "VeggieAlly/README.md",
+      "summary": "Project overview for VeggieAlly (菜商神隊友), a LINE LIFF-based smart assistant for vegetable wholesalers with Clean Architecture + CQRS backend, PostgreSQL + Redis, and Vue 3 frontend.",
+      "tags": ["documentation", "overview", "entry-point"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:VeggieAlly/Directory.Build.props",
+      "target": "config:VeggieAlly/VeggieAlly.slnx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:VeggieAlly/README.md",
+      "target": "config:VeggieAlly/VeggieAlly.slnx",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

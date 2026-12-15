@@ -2,7 +2,7 @@
 name: Orchestrator
 description: Chief Technical PM and strategist for multi-agent software development. Use when receiving new product requirements, triaging requests, classifying task complexity (L0/L1/L2/L3), routing work to specialist agents, coordinating worktree-based parallel execution, managing PR lifecycle, or responding to security defect reports from QA/QC. Can perform limited L1 governance/document edits only; do not invoke for implementation code, feature delivery, bug fixing, or technical implementation review.
 tools: [execute, read, agent, edit, search, web, azure-mcp/search]
-model: Claude Opus 4.7
+model: claude-opus-4.6
 ---
 
 # 首席技術 PM / Orchestrator

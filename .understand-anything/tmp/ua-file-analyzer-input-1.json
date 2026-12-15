@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": "VeggieAlly/tests/e2e/helpers/auth.ts", "language": "typescript", "sizeLines": 48, "fileCategory": "code"},
+    {"path": "VeggieAlly/tests/e2e/helpers/db.ts", "language": "typescript", "sizeLines": 35, "fileCategory": "code"},
+    {"path": "VeggieAlly/tests/e2e/tests/inventory.spec.ts", "language": "typescript", "sizeLines": 58, "fileCategory": "code"}
+  ],
+  "batchImportData": [
+    {"path": "VeggieAlly/tests/e2e/helpers/auth.ts", "imports": ["VeggieAlly/tests/e2e/helpers/db.ts"]},
+    {"path": "VeggieAlly/tests/e2e/helpers/db.ts", "imports": []},
+    {"path": "VeggieAlly/tests/e2e/tests/inventory.spec.ts", "imports": ["VeggieAlly/tests/e2e/helpers/auth.ts", "VeggieAlly/tests/e2e/helpers/db.ts"]}
+  ]
+}

@@ -1,0 +1,2058 @@
+{
+  "name": "liff-app",
+  "description": "LINE Front-in-Front application built with Vue 3, Pinia, and Vite — part of a multi-agent development team framework. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+  "languages": [
+    "config",
+    "csharp",
+    "csproj",
+    "css",
+    "dockerfile",
+    "feature",
+    "html",
+    "http",
+    "json",
+    "markdown",
+    "props",
+    "shell",
+    "slnx",
+    "sql",
+    "typescript",
+    "unknown",
+    "vue",
+    "yaml"
+  ],
+  "frameworks": [
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "Pinia",
+    "Vite",
+    "Vitest",
+    "Vue"
+  ],
+  "files": [
+    {
+      "path": ".claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 25,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".github/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 201,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/backend-pg.agent.md",
+      "language": "markdown",
+      "sizeLines": 107,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/dba.agent.md",
+      "language": "markdown",
+      "sizeLines": 110,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/e2e-test.agent.md",
+      "language": "markdown",
+      "sizeLines": 132,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/frontend-pg.agent.md",
+      "language": "markdown",
+      "sizeLines": 86,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/orchestrator.agent.md",
+      "language": "markdown",
+      "sizeLines": 180,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/qa-qc.agent.md",
+      "language": "markdown",
+      "sizeLines": 146,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/agents/sa-sd.agent.md",
+      "language": "markdown",
+      "sizeLines": 105,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "language": "yaml",
+      "sizeLines": 136,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".github/skills/agent-handoff-contract/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 162,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/bdd-conventions/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 219,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/bdd-coverage-checker/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 160,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/blueprint-review-gate/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-api-controller/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 734,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-audit-trail/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 834,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-clean-architecture/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 597,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-cqrs-command/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 605,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-cqrs-query/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 708,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-dapper-query/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 322,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-domain-entity/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 747,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-domain-events/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 780,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-ef-core-configuration/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 673,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-email-aws-ses/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 677,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-email-sendgrid/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 362,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-fluent-validation/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 696,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-health-checks/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 211,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-integration-testing/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 898,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-jwt-authentication/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 1210,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-outbox-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 710,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-permission-authorization/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 757,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-pipeline-behaviors/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 806,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-quartz-jobs/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 662,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-repository-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 696,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-result-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 765,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-skill-routing/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 106,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-specification-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 271,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-unit-testing/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 889,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/git-conventions/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 213,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/human-decision-protocol/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/postgresql-code-review/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 211,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-api-top10.md",
+      "language": "markdown",
+      "sizeLines": 225,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-llm-top10.md",
+      "language": "markdown",
+      "sizeLines": 220,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-web-top10.md",
+      "language": "markdown",
+      "sizeLines": 200,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/pdpa-compliance.md",
+      "language": "markdown",
+      "sizeLines": 268,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/severity-matrix.md",
+      "language": "markdown",
+      "sizeLines": 178,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 91,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/supply-chain-tooling.md",
+      "language": "markdown",
+      "sizeLines": 186,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/sql-code-review/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 300,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/analysis-principles.md",
+      "language": "markdown",
+      "sizeLines": 421,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/diagram-conventions.md",
+      "language": "markdown",
+      "sizeLines": 491,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "language": "markdown",
+      "sizeLines": 708,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/orchestrator.md",
+      "language": "markdown",
+      "sizeLines": 593,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/output-formats.md",
+      "language": "markdown",
+      "sizeLines": 1062,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md",
+      "language": "markdown",
+      "sizeLines": 133,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md",
+      "language": "markdown",
+      "sizeLines": 273,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md",
+      "language": "markdown",
+      "sizeLines": 68,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-findings.md",
+      "language": "markdown",
+      "sizeLines": 197,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-incremental-html.md",
+      "language": "markdown",
+      "sizeLines": 150,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-inventory.md",
+      "language": "markdown",
+      "sizeLines": 139,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-stride-analysis.md",
+      "language": "markdown",
+      "sizeLines": 106,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-summary-dfd.md",
+      "language": "markdown",
+      "sizeLines": 62,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-threatmodel.md",
+      "language": "markdown",
+      "sizeLines": 65,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/tmt-element-taxonomy.md",
+      "language": "markdown",
+      "sizeLines": 187,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/verification-checklist.md",
+      "language": "markdown",
+      "sizeLines": 639,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 75,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".understand-anything/config.json",
+      "language": "json",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-1.json",
+      "language": "json",
+      "sizeLines": 76,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-2.json",
+      "language": "json",
+      "sizeLines": 146,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-3.json",
+      "language": "json",
+      "sizeLines": 162,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-4.json",
+      "language": "json",
+      "sizeLines": 45,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-5.json",
+      "language": "json",
+      "sizeLines": 102,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-6.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-7.json",
+      "language": "json",
+      "sizeLines": 26,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-8.json",
+      "language": "json",
+      "sizeLines": 27,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batch-9.json",
+      "language": "json",
+      "sizeLines": 99,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/batches.json",
+      "language": "json",
+      "sizeLines": 2538,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/intermediate/scan-result.json",
+      "language": "json",
+      "sizeLines": 1765,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-1.json",
+      "language": "json",
+      "sizeLines": 44,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-10.json",
+      "language": "json",
+      "sizeLines": 50,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-11.json",
+      "language": "json",
+      "sizeLines": 29,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-12.json",
+      "language": "json",
+      "sizeLines": 43,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-13.json",
+      "language": "json",
+      "sizeLines": 85,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-14.json",
+      "language": "json",
+      "sizeLines": 36,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-15.json",
+      "language": "json",
+      "sizeLines": 183,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-16.json",
+      "language": "json",
+      "sizeLines": 183,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-17.json",
+      "language": "json",
+      "sizeLines": 191,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-18.json",
+      "language": "json",
+      "sizeLines": 183,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-19.json",
+      "language": "json",
+      "sizeLines": 183,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-2.json",
+      "language": "json",
+      "sizeLines": 47,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-20.json",
+      "language": "json",
+      "sizeLines": 183,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-21.json",
+      "language": "json",
+      "sizeLines": 155,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-3.json",
+      "language": "json",
+      "sizeLines": 40,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-4.json",
+      "language": "json",
+      "sizeLines": 29,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-5.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-6.json",
+      "language": "json",
+      "sizeLines": 57,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-7.json",
+      "language": "json",
+      "sizeLines": 57,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-8.json",
+      "language": "json",
+      "sizeLines": 57,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/batch-inputs/batch-9.json",
+      "language": "json",
+      "sizeLines": 71,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-file-analyzer-input-2.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-file-analyzer-input-3.json",
+      "language": "json",
+      "sizeLines": 30,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-file-analyzer-input-5.json",
+      "language": "json",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-file-extract-results-2.json",
+      "language": "json",
+      "sizeLines": 203,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-file-extract-results-3.json",
+      "language": "json",
+      "sizeLines": 35,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-file-extract-results-5.json",
+      "language": "json",
+      "sizeLines": 90,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-import-map-input.json",
+      "language": "json",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-import-map-output.json",
+      "language": "json",
+      "sizeLines": 270,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/tmp/ua-scan-files.json",
+      "language": "json",
+      "sizeLines": 1509,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/baseline-pilot.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/baseline.md",
+      "language": "markdown",
+      "sizeLines": 72,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/code-review-report.md",
+      "language": "markdown",
+      "sizeLines": 348,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/e2e-test-plan.md",
+      "language": "markdown",
+      "sizeLines": 104,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-000-template.md",
+      "language": "markdown",
+      "sizeLines": 51,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-001-multi-agent-workflow-progressive-adoption.md",
+      "language": "markdown",
+      "sizeLines": 156,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-002-qa-qc-blueprint-review-gate.md",
+      "language": "markdown",
+      "sizeLines": 181,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-003-agent-governance-simplification.md",
+      "language": "markdown",
+      "sizeLines": 83,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/dry-run-adr-template.feature",
+      "language": "feature",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/specs/feature-40-redis-cache-strategy.md",
+      "language": "markdown",
+      "sizeLines": 517,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P1-001-project-skeleton-spec.md",
+      "language": "markdown",
+      "sizeLines": 728,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P1-002-003-incremental-spec.md",
+      "language": "markdown",
+      "sizeLines": 190,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-001-sk-plugins-validation-spec.md",
+      "language": "markdown",
+      "sizeLines": 217,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-001-test-plan.md",
+      "language": "markdown",
+      "sizeLines": 48,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-002-flex-message-spec.md",
+      "language": "markdown",
+      "sizeLines": 136,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P2-003-audio-stt-spec.md",
+      "language": "markdown",
+      "sizeLines": 204,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P3-001-redis-draft-dual-correction-spec.md",
+      "language": "markdown",
+      "sizeLines": 821,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P3-002-publish-inventory-spec.md",
+      "language": "markdown",
+      "sizeLines": 632,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/P3-003-liff-vue3-frontend-spec.md",
+      "language": "markdown",
+      "sizeLines": 469,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/p4-001-seed-integration-test-blueprint.md",
+      "language": "markdown",
+      "sizeLines": 627,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/verification-report.md",
+      "language": "markdown",
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 110,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scripts/setup-github-labels.sh",
+      "language": "shell",
+      "sizeLines": 47,
+      "fileCategory": "script"
+    },
+    {
+      "path": "VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "language": "sql",
+      "sizeLines": 56,
+      "fileCategory": "data"
+    },
+    {
+      "path": "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql",
+      "language": "sql",
+      "sizeLines": 73,
+      "fileCategory": "data"
+    },
+    {
+      "path": "VeggieAlly/db/README.md",
+      "language": "markdown",
+      "sizeLines": 157,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "VeggieAlly/db/seeds/001_e2e_test_seed.sql",
+      "language": "sql",
+      "sizeLines": 73,
+      "fileCategory": "data"
+    },
+    {
+      "path": "VeggieAlly/Directory.Build.props",
+      "language": "props",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/docker-compose.test.yml",
+      "language": "yaml",
+      "sizeLines": 73,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "VeggieAlly/docker-compose.yml",
+      "language": "yaml",
+      "sizeLines": 42,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "VeggieAlly/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 28,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "VeggieAlly/liff-app/.env.example",
+      "language": "config",
+      "sizeLines": 7,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/env.d.ts",
+      "language": "typescript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/index.html",
+      "language": "html",
+      "sizeLines": 12,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "VeggieAlly/liff-app/package.json",
+      "language": "json",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/NumPad.test.ts",
+      "language": "typescript",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/NumPadPage.test.ts",
+      "language": "typescript",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/TodayMenuPage.test.ts",
+      "language": "typescript",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/useApi.test.ts",
+      "language": "typescript",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/useLiff.test.ts",
+      "language": "typescript",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/App.vue",
+      "language": "vue",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/ErrorPage.vue",
+      "language": "vue",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/MenuItem.vue",
+      "language": "vue",
+      "sizeLines": 190,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/NumPad.vue",
+      "language": "vue",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/Toast.vue",
+      "language": "vue",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/composables/useApi.ts",
+      "language": "typescript",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "language": "typescript",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/main.ts",
+      "language": "typescript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "language": "vue",
+      "sizeLines": 364,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "language": "vue",
+      "sizeLines": 399,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/router.ts",
+      "language": "typescript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/styles/global.css",
+      "language": "css",
+      "sizeLines": 265,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/types/api.ts",
+      "language": "typescript",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/tsconfig.app.json",
+      "language": "json",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/tsconfig.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/tsconfig.node.json",
+      "language": "json",
+      "sizeLines": 18,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/vite.config.ts",
+      "language": "typescript",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/vitest.config.ts",
+      "language": "typescript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/README.md",
+      "language": "markdown",
+      "sizeLines": 171,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IDraftMenuService.cs",
+      "language": "csharp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IFlexMessageBuilder.cs",
+      "language": "csharp",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILiffConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILineTokenService.cs",
+      "language": "csharp",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPriceValidationService.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuCache.cs",
+      "language": "csharp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuRepository.cs",
+      "language": "csharp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ITenantConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IValidationReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IVegetablePricingService.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/DependencyInjection.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemCommand.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemHandler.cs",
+      "language": "csharp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageCommand.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageHandler.cs",
+      "language": "csharp",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageCommand.cs",
+      "language": "csharp",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageHandler.cs",
+      "language": "csharp",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryCommand.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryHandler.cs",
+      "language": "csharp",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuHandler.cs",
+      "language": "csharp",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuQuery.cs",
+      "language": "csharp",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuCommand.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuHandler.cs",
+      "language": "csharp",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuCommand.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuHandler.cs",
+      "language": "csharp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Prompts/SystemPrompts.cs",
+      "language": "csharp",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/DraftMenuService.cs",
+      "language": "csharp",
+      "sizeLines": 146,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessage/FlexMessageTypes.cs",
+      "language": "csharp",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessageBuilder.cs",
+      "language": "csharp",
+      "sizeLines": 742,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/PriceValidationService.cs",
+      "language": "csharp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/ValidationReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/VeggieAlly.Application.csproj",
+      "language": "csproj",
+      "sizeLines": 15,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Abstractions/IDraftSessionStore.cs",
+      "language": "csharp",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineContentService.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Exceptions/InsufficientStockException.cs",
+      "language": "csharp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuAlreadyPublishedException.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuNotPublishedException.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftItem.cs",
+      "language": "csharp",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftMenuSession.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEvent.cs",
+      "language": "csharp",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEventSource.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineMessage.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LinePostback.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineTokenClaim.cs",
+      "language": "csharp",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineWebhookPayload.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenu.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenuItem.cs",
+      "language": "csharp",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParsedMenuItem.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParseResult.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidatedVegetableItem.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationResult.cs",
+      "language": "csharp",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationStatus.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/VeggieAlly.Domain.csproj",
+      "language": "csproj",
+      "sizeLines": 6,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiChatClientFactory.cs",
+      "language": "csharp",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiOptions.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/NoOpPublishedMenuCache.cs",
+      "language": "csharp",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/PublishedMenuCache.cs",
+      "language": "csharp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/DependencyInjection.cs",
+      "language": "csharp",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineContentService.cs",
+      "language": "csharp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineOptions.cs",
+      "language": "csharp",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineSignatureValidator.cs",
+      "language": "csharp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineTokenService.cs",
+      "language": "csharp",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/DateOnlyTypeHandler.cs",
+      "language": "csharp",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/PublishedMenuRepository.cs",
+      "language": "csharp",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Services/LiffConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Services/MockVegetablePricingService.cs",
+      "language": "csharp",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Services/TenantConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionCleanupService.cs",
+      "language": "csharp",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionStore.cs",
+      "language": "csharp",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/RedisDraftSessionStore.cs",
+      "language": "csharp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/VeggieAlly.Infrastructure.csproj",
+      "language": "csproj",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.Testing.json",
+      "language": "json",
+      "sizeLines": 27,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/LineSettings.cs",
+      "language": "csharp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/NullAuthenticationHandler.cs",
+      "language": "csharp",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/CorrectItemPriceRequest.cs",
+      "language": "csharp",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/DraftItemDto.cs",
+      "language": "csharp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Inventory/DeductInventoryRequest.cs",
+      "language": "csharp",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/DraftController.cs",
+      "language": "csharp",
+      "sizeLines": 131,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/InventoryController.cs",
+      "language": "csharp",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/MenuController.cs",
+      "language": "csharp",
+      "sizeLines": 146,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/WebhookController.cs",
+      "language": "csharp",
+      "sizeLines": 164,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LiffAuthFilter.cs",
+      "language": "csharp",
+      "sizeLines": 107,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LineSignatureAuthFilter.cs",
+      "language": "csharp",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Program.cs",
+      "language": "csharp",
+      "sizeLines": 76,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/Properties/launchSettings.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.csproj",
+      "language": "csproj",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.http",
+      "language": "http",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "language": "typescript",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "language": "typescript",
+      "sizeLines": 463,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/package.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/playwright.config.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "language": "typescript",
+      "sizeLines": 200,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/tests/publish-flow.spec.ts",
+      "language": "typescript",
+      "sizeLines": 330,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/CorrectDraftItemHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/DeductInventoryHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftMenuServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 336,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/FlexMessageBuilderTests.cs",
+      "language": "csharp",
+      "sizeLines": 255,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/GetTodayMenuHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/InMemoryDraftSessionStoreTests.cs",
+      "language": "csharp",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/InventoryControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/LineSignatureValidatorTests.cs",
+      "language": "csharp",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/LineTokenServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/MenuControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/MockVegetablePricingServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/PriceValidationServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessAudioMessageHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessTextMessageHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/PublishMenuHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/SystemPromptsTests.cs",
+      "language": "csharp",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/UnpublishMenuHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/ValidationReplyServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 214,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/VeggieAlly.Application.Tests.csproj",
+      "language": "csproj",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/WebhookControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 222,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/VeggieAlly.slnx",
+      "language": "slnx",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 286,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "large",
+  "importMap": {
+    ".claude/settings.local.json": [],
+    ".github/AGENTS.md": [],
+    ".github/agents/backend-pg.agent.md": [],
+    ".github/agents/dba.agent.md": [],
+    ".github/agents/e2e-test.agent.md": [],
+    ".github/agents/frontend-pg.agent.md": [],
+    ".github/agents/orchestrator.agent.md": [],
+    ".github/agents/qa-qc.agent.md": [],
+    ".github/agents/sa-sd.agent.md": [],
+    ".github/ISSUE_TEMPLATE/feature.yml": [],
+    ".github/skills/agent-handoff-contract/SKILL.md": [],
+    ".github/skills/bdd-conventions/SKILL.md": [],
+    ".github/skills/bdd-coverage-checker/SKILL.md": [],
+    ".github/skills/blueprint-review-gate/SKILL.md": [],
+    ".github/skills/dotnet-api-controller/SKILL.md": [],
+    ".github/skills/dotnet-audit-trail/SKILL.md": [],
+    ".github/skills/dotnet-clean-architecture/SKILL.md": [],
+    ".github/skills/dotnet-cqrs-command/SKILL.md": [],
+    ".github/skills/dotnet-cqrs-query/SKILL.md": [],
+    ".github/skills/dotnet-dapper-query/SKILL.md": [],
+    ".github/skills/dotnet-domain-entity/SKILL.md": [],
+    ".github/skills/dotnet-domain-events/SKILL.md": [],
+    ".github/skills/dotnet-ef-core-configuration/SKILL.md": [],
+    ".github/skills/dotnet-email-aws-ses/SKILL.md": [],
+    ".github/skills/dotnet-email-sendgrid/SKILL.md": [],
+    ".github/skills/dotnet-fluent-validation/SKILL.md": [],
+    ".github/skills/dotnet-health-checks/SKILL.md": [],
+    ".github/skills/dotnet-integration-testing/SKILL.md": [],
+    ".github/skills/dotnet-jwt-authentication/SKILL.md": [],
+    ".github/skills/dotnet-outbox-pattern/SKILL.md": [],
+    ".github/skills/dotnet-permission-authorization/SKILL.md": [],
+    ".github/skills/dotnet-pipeline-behaviors/SKILL.md": [],
+    ".github/skills/dotnet-quartz-jobs/SKILL.md": [],
+    ".github/skills/dotnet-repository-pattern/SKILL.md": [],
+    ".github/skills/dotnet-result-pattern/SKILL.md": [],
+    ".github/skills/dotnet-skill-routing/SKILL.md": [],
+    ".github/skills/dotnet-specification-pattern/SKILL.md": [],
+    ".github/skills/dotnet-unit-testing/SKILL.md": [],
+    ".github/skills/git-conventions/SKILL.md": [],
+    ".github/skills/human-decision-protocol/SKILL.md": [],
+    ".github/skills/postgresql-code-review/SKILL.md": [],
+    ".github/skills/security-baseline/owasp-api-top10.md": [],
+    ".github/skills/security-baseline/owasp-llm-top10.md": [],
+    ".github/skills/security-baseline/owasp-web-top10.md": [],
+    ".github/skills/security-baseline/pdpa-compliance.md": [],
+    ".github/skills/security-baseline/severity-matrix.md": [],
+    ".github/skills/security-baseline/SKILL.md": [],
+    ".github/skills/security-baseline/supply-chain-tooling.md": [],
+    ".github/skills/sql-code-review/SKILL.md": [],
+    ".github/skills/threat-model-analyst/references/analysis-principles.md": [],
+    ".github/skills/threat-model-analyst/references/diagram-conventions.md": [],
+    ".github/skills/threat-model-analyst/references/incremental-orchestrator.md": [],
+    ".github/skills/threat-model-analyst/references/orchestrator.md": [],
+    ".github/skills/threat-model-analyst/references/output-formats.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-findings.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-incremental-html.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-inventory.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-stride-analysis.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-summary-dfd.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-threatmodel.md": [],
+    ".github/skills/threat-model-analyst/references/tmt-element-taxonomy.md": [],
+    ".github/skills/threat-model-analyst/references/verification-checklist.md": [],
+    ".github/skills/threat-model-analyst/SKILL.md": [],
+    ".understand-anything/.understandignore": [],
+    ".understand-anything/config.json": [],
+    ".understand-anything/intermediate/batch-1.json": [],
+    ".understand-anything/intermediate/batch-2.json": [],
+    ".understand-anything/intermediate/batch-3.json": [],
+    ".understand-anything/intermediate/batch-4.json": [],
+    ".understand-anything/intermediate/batch-5.json": [],
+    ".understand-anything/intermediate/batch-6.json": [],
+    ".understand-anything/intermediate/batch-7.json": [],
+    ".understand-anything/intermediate/batch-8.json": [],
+    ".understand-anything/intermediate/batch-9.json": [],
+    ".understand-anything/intermediate/batches.json": [],
+    ".understand-anything/intermediate/scan-result.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-1.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-10.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-11.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-12.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-13.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-14.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-15.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-16.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-17.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-18.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-19.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-2.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-20.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-21.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-3.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-4.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-5.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-6.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-7.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-8.json": [],
+    ".understand-anything/tmp/batch-inputs/batch-9.json": [],
+    ".understand-anything/tmp/ua-file-analyzer-input-2.json": [],
+    ".understand-anything/tmp/ua-file-analyzer-input-3.json": [],
+    ".understand-anything/tmp/ua-file-analyzer-input-5.json": [],
+    ".understand-anything/tmp/ua-file-extract-results-2.json": [],
+    ".understand-anything/tmp/ua-file-extract-results-3.json": [],
+    ".understand-anything/tmp/ua-file-extract-results-5.json": [],
+    ".understand-anything/tmp/ua-import-map-input.json": [],
+    ".understand-anything/tmp/ua-import-map-output.json": [],
+    ".understand-anything/tmp/ua-scan-files.json": [],
+    "docs/baseline-pilot.md": [],
+    "docs/baseline.md": [],
+    "docs/code-review-report.md": [],
+    "docs/e2e-test-plan.md": [],
+    "docs/specs/adr/ADR-000-template.md": [],
+    "docs/specs/adr/ADR-001-multi-agent-workflow-progressive-adoption.md": [],
+    "docs/specs/adr/ADR-002-qa-qc-blueprint-review-gate.md": [],
+    "docs/specs/adr/ADR-003-agent-governance-simplification.md": [],
+    "docs/specs/dry-run-adr-template.feature": [],
+    "docs/specs/feature-40-redis-cache-strategy.md": [],
+    "docs/specs/P1-001-project-skeleton-spec.md": [],
+    "docs/specs/P1-002-003-incremental-spec.md": [],
+    "docs/specs/P2-001-sk-plugins-validation-spec.md": [],
+    "docs/specs/P2-001-test-plan.md": [],
+    "docs/specs/P2-002-flex-message-spec.md": [],
+    "docs/specs/P2-003-audio-stt-spec.md": [],
+    "docs/specs/P3-001-redis-draft-dual-correction-spec.md": [],
+    "docs/specs/P3-002-publish-inventory-spec.md": [],
+    "docs/specs/P3-003-liff-vue3-frontend-spec.md": [],
+    "docs/specs/p4-001-seed-integration-test-blueprint.md": [],
+    "docs/verification-report.md": [],
+    "README.md": [],
+    "scripts/setup-github-labels.sh": [],
+    "VeggieAlly/db/migrations/001_create_published_menus.sql": [],
+    "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql": [],
+    "VeggieAlly/db/README.md": [],
+    "VeggieAlly/db/seeds/001_e2e_test_seed.sql": [],
+    "VeggieAlly/Directory.Build.props": [],
+    "VeggieAlly/docker-compose.test.yml": [],
+    "VeggieAlly/docker-compose.yml": [],
+    "VeggieAlly/Dockerfile": [],
+    "VeggieAlly/liff-app/.env.example": [],
+    "VeggieAlly/liff-app/env.d.ts": [],
+    "VeggieAlly/liff-app/index.html": [],
+    "VeggieAlly/liff-app/package.json": [],
+    "VeggieAlly/liff-app/src/__tests__/NumPad.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/NumPadPage.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/TodayMenuPage.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/useApi.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/useLiff.test.ts": [],
+    "VeggieAlly/liff-app/src/App.vue": [],
+    "VeggieAlly/liff-app/src/components/ErrorPage.vue": [],
+    "VeggieAlly/liff-app/src/components/MenuItem.vue": [],
+    "VeggieAlly/liff-app/src/components/NumPad.vue": [],
+    "VeggieAlly/liff-app/src/components/Toast.vue": [],
+    "VeggieAlly/liff-app/src/composables/useApi.ts": [],
+    "VeggieAlly/liff-app/src/composables/useLiff.ts": [],
+    "VeggieAlly/liff-app/src/main.ts": [
+      "VeggieAlly/liff-app/src/App.vue",
+      "VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "VeggieAlly/liff-app/src/router.ts",
+      "VeggieAlly/liff-app/src/styles/global.css"
+    ],
+    "VeggieAlly/liff-app/src/pages/NumPadPage.vue": [],
+    "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue": [],
+    "VeggieAlly/liff-app/src/router.ts": [
+      "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue"
+    ],
+    "VeggieAlly/liff-app/src/styles/global.css": [],
+    "VeggieAlly/liff-app/src/types/api.ts": [],
+    "VeggieAlly/liff-app/tsconfig.app.json": [],
+    "VeggieAlly/liff-app/tsconfig.json": [],
+    "VeggieAlly/liff-app/tsconfig.node.json": [],
+    "VeggieAlly/liff-app/vite.config.ts": [],
+    "VeggieAlly/liff-app/vitest.config.ts": [],
+    "VeggieAlly/README.md": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IDraftMenuService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IFlexMessageBuilder.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILiffConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILineTokenService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPriceValidationService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuCache.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuRepository.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ITenantConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IValidationReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IVegetablePricingService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/DependencyInjection.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuQuery.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Prompts/SystemPrompts.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/DraftMenuService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessage/FlexMessageTypes.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessageBuilder.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/PriceValidationService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/ValidationReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/VeggieAlly.Application.csproj": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Abstractions/IDraftSessionStore.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineContentService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Exceptions/InsufficientStockException.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuAlreadyPublishedException.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuNotPublishedException.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftMenuSession.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEvent.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEventSource.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineMessage.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LinePostback.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineTokenClaim.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineWebhookPayload.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenu.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenuItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParsedMenuItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParseResult.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidatedVegetableItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationResult.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationStatus.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/VeggieAlly.Domain.csproj": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiChatClientFactory.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiOptions.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/NoOpPublishedMenuCache.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/PublishedMenuCache.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/DependencyInjection.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineContentService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineOptions.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineSignatureValidator.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineTokenService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/DateOnlyTypeHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/PublishedMenuRepository.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Services/LiffConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Services/MockVegetablePricingService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Services/TenantConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionCleanupService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/InMemoryDraftSessionStore.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Storage/RedisDraftSessionStore.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/VeggieAlly.Infrastructure.csproj": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.json": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.Testing.json": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/LineSettings.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Configuration/NullAuthenticationHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/CorrectItemPriceRequest.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Draft/DraftItemDto.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Contracts/Inventory/DeductInventoryRequest.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/DraftController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/InventoryController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/MenuController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Controllers/WebhookController.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LiffAuthFilter.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Filters/LineSignatureAuthFilter.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Program.cs": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/Properties/launchSettings.json": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.csproj": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.http": [],
+    "VeggieAlly/tests/e2e/helpers/auth.ts": [],
+    "VeggieAlly/tests/e2e/helpers/db.ts": [
+      "VeggieAlly/tests/e2e/helpers/auth.ts"
+    ],
+    "VeggieAlly/tests/e2e/package.json": [],
+    "VeggieAlly/tests/e2e/playwright.config.ts": [],
+    "VeggieAlly/tests/e2e/tests/inventory.spec.ts": [
+      "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "VeggieAlly/tests/e2e/helpers/db.ts"
+    ],
+    "VeggieAlly/tests/e2e/tests/publish-flow.spec.ts": [
+      "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "VeggieAlly/tests/e2e/helpers/db.ts"
+    ],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/CorrectDraftItemHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/DeductInventoryHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftControllerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftMenuServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/FlexMessageBuilderTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/GetTodayMenuHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/InMemoryDraftSessionStoreTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/InventoryControllerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/LineSignatureValidatorTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/LineTokenServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/MenuControllerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/MockVegetablePricingServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/PriceValidationServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessAudioMessageHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessTextMessageHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/PublishMenuHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/SystemPromptsTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/UnpublishMenuHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/ValidationReplyServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/VeggieAlly.Application.Tests.csproj": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/WebhookControllerTests.cs": [],
+    "VeggieAlly/VeggieAlly.slnx": []
+  }
+}

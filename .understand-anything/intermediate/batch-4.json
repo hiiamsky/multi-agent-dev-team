@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "service:VeggieAlly/docker-compose.test.yml",
+      "type": "service",
+      "name": "docker-compose.test.yml",
+      "filePath": "VeggieAlly/docker-compose.test.yml",
+      "summary": "Testing environment compose overlay that overrides the veggie-ally service into Testing mode (enabling LiffAuthFilter X-Test-Auth bypass) and adds a db-init one-shot container for schema migration and E2E seed data.",
+      "tags": ["orchestration", "infrastructure", "testing", "e2e", "containerization"],
+      "complexity": "moderate",
+      "languageNotes": "Compose overlay pattern: used together with base compose via -f docker-compose.yml -f docker-compose.test.yml; all credentials replaced with dummy values to prevent accidental use of real secrets."
+    },
+    {
+      "id": "service:VeggieAlly/docker-compose.yml",
+      "type": "service",
+      "name": "docker-compose.yml",
+      "filePath": "VeggieAlly/docker-compose.yml",
+      "summary": "Main VeggieAlly compose orchestration defining redis, postgres, and veggie-ally services that form the local development stack, with LINE and Gemini secrets injected via environment variables.",
+      "tags": ["orchestration", "infrastructure", "containerization", "development"],
+      "complexity": "simple",
+      "languageNotes": "Secrets injected via ${VAR} environment variable interpolation; ConnectionStrings follow .NET double-underscore naming convention mapped to IConfiguration sections."
+    },
+    {
+      "id": "service:VeggieAlly/Dockerfile",
+      "type": "service",
+      "name": "Dockerfile",
+      "filePath": "VeggieAlly/Dockerfile",
+      "summary": "Multi-stage Docker build for VeggieAlly.WebAPI with base/build/publish/final stages producing a minimal ASP.NET Core 10.0 runtime image, running as non-root APP_UID.",
+      "tags": ["containerization", "infrastructure", "deployment", "dotnet", "multi-stage-build"],
+      "complexity": "moderate",
+      "languageNotes": "Multi-stage build separates SDK from runtime; final image contains only aspnet runtime and published DLL; explicit COPY of each csproj maximizes layer cache."
+    }
+  ],
+  "edges": [
+    {"source": "service:VeggieAlly/docker-compose.yml", "target": "service:VeggieAlly/Dockerfile", "type": "depends_on", "direction": "forward", "weight": 0.6},
+    {"source": "service:VeggieAlly/docker-compose.test.yml", "target": "service:VeggieAlly/docker-compose.yml", "type": "depends_on", "direction": "forward", "weight": 0.6}
+  ]
+}

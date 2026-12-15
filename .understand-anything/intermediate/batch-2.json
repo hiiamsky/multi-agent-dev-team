@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "file:VeggieAlly/liff-app/src/App.vue",
+      "type": "file",
+      "name": "App.vue",
+      "filePath": "VeggieAlly/liff-app/src/App.vue",
+      "summary": "Root Vue component that bootstraps the LIFF client app by invoking the useLiff composable during setup.",
+      "tags": ["entry-point", "component", "vue"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "type": "file",
+      "name": "useLiff.ts",
+      "filePath": "VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "summary": "Composable hook that manages LINE LIFF SDK lifecycle including initialization, authentication state, user profile retrieval, and window close functionality.",
+      "tags": ["hook", "service", "api-handler"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:VeggieAlly/liff-app/src/main.ts",
+      "type": "file",
+      "name": "main.ts",
+      "filePath": "VeggieAlly/liff-app/src/main.ts",
+      "summary": "Vue application entry point that initializes the router and Pinia store, then mounts the app to the DOM with a loading spinner for the LIFF client environment.",
+      "tags": ["entry-point", "bootstrap", "vue"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/composables/useLiff.ts:useLiff",
+      "type": "function",
+      "name": "useLiff",
+      "filePath": "VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "lineRange": [25, 94],
+      "summary": "Vue composable that initializes the LIFF SDK, manages authenticated logged-in reactive state, provides getAccessToken, getProfile, closeWindow helpers, and exposes resetLiffInstance for hot-swap scenarios.",
+      "tags": ["hook", "service", "singleton"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/main.ts:initApp",
+      "type": "function",
+      "name": "initApp",
+      "filePath": "VeggieAlly/liff-app/src/main.ts",
+      "lineRange": [8, 43],
+      "summary": "Async bootstrap function that validates VITE_LIFF_ID, initializes LIFF, creates and mounts the Vue app; falls back to a DOM-injected error page via DOM API to avoid XSS when initialization fails.",
+      "tags": ["bootstrap", "async", "initialization", "error-handling"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:VeggieAlly/liff-app/src/App.vue",
+      "target": "file:VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/main.ts",
+      "target": "file:VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/main.ts",
+      "target": "file:VeggieAlly/liff-app/src/router.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "target": "function:VeggieAlly/liff-app/src/composables/useLiff.ts:useLiff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/main.ts",
+      "target": "function:VeggieAlly/liff-app/src/main.ts:initApp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

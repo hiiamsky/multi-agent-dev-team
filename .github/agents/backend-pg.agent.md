@@ -2,7 +2,7 @@
 name: Backend PG
 description: Backend implementation specialist for C# .NET Core with Clean Architecture and CQRS. Use when implementing API controllers, Command/Query handlers, Domain entities, Dapper-based Infrastructure, or when reviewing frontend/DBA outputs for contract alignment. Do not invoke for frontend rendering, database schema design, or QA validation tasks.
 tools: [vscode, execute, read, agent, edit, search, web, azure-mcp/search, todo]
-model: Claude Sonnet 4.6
+model: claude-sonnet-4.6
 ---
 
 # 後端 PG Agent

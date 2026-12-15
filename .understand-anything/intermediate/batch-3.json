@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "type": "file",
+      "name": "NumPadPage.vue",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "summary": "LIFF 修正價格頁面，提供數字鍵盤介面讓商家透過 QueryString 帶入品項與欄位後修改進貨價或銷售價，並呼叫後端 API 完成草稿修正。",
+      "tags": [
+        "liff-page",
+        "vue-component",
+        "numpad",
+        "price-correction",
+        "api-handler"
+      ],
+      "complexity": "complex",
+      "languageNotes": "使用 Vue 3 <script setup> 與 Composition API，搭配 vue-router 的 useRoute 讀取 QueryString，並透過 inject 取得 LiffService。"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:validateQueryParams",
+      "type": "function",
+      "name": "validateQueryParams",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [
+        114,
+        133
+      ],
+      "summary": "驗證 URL QueryString 內的 itemId（32 字元 hex）與 field（buy_price 或 sell_price），失敗時設定 validationError 並顯示錯誤頁。",
+      "tags": [
+        "validation",
+        "query-params",
+        "guard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:loadItemInfo",
+      "type": "function",
+      "name": "loadItemInfo",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [
+        136,
+        158
+      ],
+      "summary": "從 URL QueryString 載入品項資訊（名稱與目前價格），依 field 決定顯示進貨價或銷售價。",
+      "tags": [
+        "data-loading",
+        "query-params",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleInput",
+      "type": "function",
+      "name": "handleInput",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [
+        161,
+        181
+      ],
+      "summary": "處理數字鍵盤輸入事件，支援 '00' 與單一數字，並避免前導零、限制最大長度 5 位。",
+      "tags": [
+        "event-handler",
+        "input",
+        "numpad"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleSubmit",
+      "type": "function",
+      "name": "handleSubmit",
+      "filePath": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "lineRange": [
+        190,
+        237
+      ],
+      "summary": "送出修正價格請求至 /api/draft/item/{itemId}，依驗證結果顯示成功或警告 Toast，並在錯誤時根據 401/404 等錯誤碼顯示對應訊息。",
+      "tags": [
+        "api-handler",
+        "submit",
+        "error-handling",
+        "async"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "type": "file",
+      "name": "TodayMenuPage.vue",
+      "filePath": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "summary": "LIFF 今日菜單頁面，載入並顯示已發布菜單品項，使用者可設定訂購數量並送出訂單以扣除庫存。",
+      "tags": [
+        "liff-page",
+        "vue-component",
+        "menu",
+        "order",
+        "api-handler"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Vue 3 <script setup> 搭配 composables（useApi、useLiff），透過 MenuItem 子元件迭代品項列表並彙整訂單總計。"
+    },
+    {
+      "id": "file:VeggieAlly/liff-app/src/router.ts",
+      "type": "file",
+      "name": "router.ts",
+      "filePath": "VeggieAlly/liff-app/src/router.ts",
+      "summary": "Vue Router 設定檔，採用 hash history 並註冊 /numpad（NumPadPage）與 /menu（TodayMenuPage）兩個 LIFF 頁面，根路徑重導至 /menu。",
+      "tags": [
+        "router",
+        "configuration",
+        "entry-point",
+        "vue-router"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "target": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:validateQueryParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "target": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:loadItemInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "target": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "target": "function:VeggieAlly/liff-app/src/pages/NumPadPage.vue:handleSubmit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/liff-app/src/router.ts",
+      "target": "file:VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

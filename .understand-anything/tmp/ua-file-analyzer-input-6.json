@@ -1,0 +1,13 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": ".github/agents/backend-pg.agent.md", "language": "markdown", "sizeLines": 94, "fileCategory": "docs"},
+    {"path": ".github/agents/dba.agent.md", "language": "markdown", "sizeLines": 93, "fileCategory": "docs"},
+    {"path": ".github/agents/e2e-test.agent.md", "language": "markdown", "sizeLines": 85, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    ".github/agents/backend-pg.agent.md": [],
+    ".github/agents/dba.agent.md": [],
+    ".github/agents/e2e-test.agent.md": []
+  }
+}

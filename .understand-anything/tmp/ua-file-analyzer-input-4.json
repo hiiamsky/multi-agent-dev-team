@@ -1,0 +1,9 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": "VeggieAlly/docker-compose.test.yml", "language": "yaml", "sizeLines": 26, "fileCategory": "infra"},
+    {"path": "VeggieAlly/docker-compose.yml", "language": "yaml", "sizeLines": 51, "fileCategory": "infra"},
+    {"path": "VeggieAlly/Dockerfile", "language": "dockerfile", "sizeLines": 18, "fileCategory": "infra"}
+  ],
+  "batchImportData": {}
+}

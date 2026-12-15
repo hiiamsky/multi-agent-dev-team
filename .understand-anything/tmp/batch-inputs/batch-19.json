@@ -1,0 +1,184 @@
+{
+  "batchIndex": 19,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEvent.cs",
+      "language": "csharp",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEventSource.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineMessage.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LinePostback.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineTokenClaim.cs",
+      "language": "csharp",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineWebhookPayload.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenu.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenuItem.cs",
+      "language": "csharp",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParsedMenuItem.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParseResult.cs",
+      "language": "csharp",
+      "sizeLines": 2,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidatedVegetableItem.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationResult.cs",
+      "language": "csharp",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationStatus.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/VeggieAlly.Domain.csproj",
+      "language": "csproj",
+      "sizeLines": 6,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiChatClientFactory.cs",
+      "language": "csharp",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiOptions.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/NoOpPublishedMenuCache.cs",
+      "language": "csharp",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/PublishedMenuCache.cs",
+      "language": "csharp",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/DependencyInjection.cs",
+      "language": "csharp",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineContentService.cs",
+      "language": "csharp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineOptions.cs",
+      "language": "csharp",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineSignatureValidator.cs",
+      "language": "csharp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineTokenService.cs",
+      "language": "csharp",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/DateOnlyTypeHandler.cs",
+      "language": "csharp",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEvent.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineEventSource.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineMessage.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LinePostback.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineTokenClaim.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Line/LineWebhookPayload.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenu.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Menu/PublishedMenuItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParsedMenuItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Parsing/ParseResult.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidatedVegetableItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationResult.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/ValueObjects/ValidationStatus.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/VeggieAlly.Domain.csproj": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiChatClientFactory.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/AI/GeminiOptions.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/NoOpPublishedMenuCache.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Cache/PublishedMenuCache.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/DependencyInjection.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineContentService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineOptions.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineSignatureValidator.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Line/LineTokenService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Infrastructure/Persistence/DateOnlyTypeHandler.cs": []
+  },
+  "neighborMap": {}
+}

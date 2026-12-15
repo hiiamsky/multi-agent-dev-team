@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "table:VeggieAlly/db/migrations/001_create_published_menus.sql:published_menus",
+      "type": "table",
+      "name": "published_menus",
+      "filePath": "VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "lineRange": [5, 14],
+      "summary": "Core published menu table with GUID primary key, tenant isolation via tenant_id, and a UNIQUE constraint on (tenant_id, date) to ensure one menu per tenant per day.",
+      "tags": ["data-model", "schema-definition", "migration", "unique-constraint"],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:VeggieAlly/db/migrations/001_create_published_menus.sql:published_menu_items",
+      "type": "table",
+      "name": "published_menu_items",
+      "filePath": "VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "lineRange": [21, 38],
+      "summary": "Menu item details table with foreign key to published_menus, pricing fields (buy_price, sell_price), stock tracking (original_qty, remaining_qty), and CHECK constraints preventing negative values.",
+      "tags": ["data-model", "schema-definition", "migration", "foreign-key"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql",
+      "type": "file",
+      "name": "002_ensure_published_menus_unique_constraint.sql",
+      "filePath": "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql",
+      "summary": "Idempotent PL/pgSQL migration that defensively adds a UNIQUE constraint on (tenant_id, date) to published_menus, validates its existence, and checks index coverage for multi-tenant query patterns.",
+      "tags": ["migration", "constraint", "idempotent", "database"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "type": "file",
+      "name": "001_create_published_menus.sql",
+      "filePath": "VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "summary": "Foundation migration creating published_menus and published_menu_items tables with multi-tenant isolation, price validation constraints, and indexes on tenant_id, date, menu_id, and item name.",
+      "tags": ["migration", "schema-definition", "database", "multi-tenant"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "target": "table:VeggieAlly/db/migrations/001_create_published_menus.sql:published_menus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "target": "table:VeggieAlly/db/migrations/001_create_published_menus.sql:published_menu_items",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql",
+      "target": "file:VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

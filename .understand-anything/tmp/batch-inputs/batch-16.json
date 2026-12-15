@@ -1,0 +1,184 @@
+{
+  "batchIndex": 16,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": ".github/skills/dotnet-quartz-jobs/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 662,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-repository-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 696,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-result-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 765,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-skill-routing/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 106,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-specification-pattern/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 271,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/dotnet-unit-testing/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 889,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/git-conventions/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 213,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/human-decision-protocol/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/postgresql-code-review/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 211,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/sql-code-review/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 300,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 75,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".understand-anything/config.json",
+      "language": "json",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docs/specs/dry-run-adr-template.feature",
+      "language": "feature",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 110,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scripts/setup-github-labels.sh",
+      "language": "shell",
+      "sizeLines": 47,
+      "fileCategory": "script"
+    },
+    {
+      "path": "VeggieAlly/db/README.md",
+      "language": "markdown",
+      "sizeLines": 157,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "VeggieAlly/db/seeds/001_e2e_test_seed.sql",
+      "language": "sql",
+      "sizeLines": 73,
+      "fileCategory": "data"
+    },
+    {
+      "path": "VeggieAlly/Directory.Build.props",
+      "language": "props",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/env.d.ts",
+      "language": "typescript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/NumPad.test.ts",
+      "language": "typescript",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/NumPadPage.test.ts",
+      "language": "typescript",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/TodayMenuPage.test.ts",
+      "language": "typescript",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/useApi.test.ts",
+      "language": "typescript",
+      "sizeLines": 96,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/__tests__/useLiff.test.ts",
+      "language": "typescript",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    ".github/skills/dotnet-quartz-jobs/SKILL.md": [],
+    ".github/skills/dotnet-repository-pattern/SKILL.md": [],
+    ".github/skills/dotnet-result-pattern/SKILL.md": [],
+    ".github/skills/dotnet-skill-routing/SKILL.md": [],
+    ".github/skills/dotnet-specification-pattern/SKILL.md": [],
+    ".github/skills/dotnet-unit-testing/SKILL.md": [],
+    ".github/skills/git-conventions/SKILL.md": [],
+    ".github/skills/human-decision-protocol/SKILL.md": [],
+    ".github/skills/postgresql-code-review/SKILL.md": [],
+    ".github/skills/sql-code-review/SKILL.md": [],
+    ".github/skills/threat-model-analyst/SKILL.md": [],
+    ".understand-anything/.understandignore": [],
+    ".understand-anything/config.json": [],
+    "docs/specs/dry-run-adr-template.feature": [],
+    "README.md": [],
+    "scripts/setup-github-labels.sh": [],
+    "VeggieAlly/db/README.md": [],
+    "VeggieAlly/db/seeds/001_e2e_test_seed.sql": [],
+    "VeggieAlly/Directory.Build.props": [],
+    "VeggieAlly/liff-app/env.d.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/NumPad.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/NumPadPage.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/TodayMenuPage.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/useApi.test.ts": [],
+    "VeggieAlly/liff-app/src/__tests__/useLiff.test.ts": []
+  },
+  "neighborMap": {}
+}

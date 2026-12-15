@@ -1,0 +1,204 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "VeggieAlly/liff-app/src/App.vue",
+      "language": "vue",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 28,
+      "metrics": {}
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/composables/useLiff.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 94,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "resetLiffInstance",
+          "startLine": 21,
+          "endLine": 23,
+          "params": []
+        },
+        {
+          "name": "useLiff",
+          "startLine": 25,
+          "endLine": 94,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "resetLiffInstance",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "useLiff",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useLiff",
+          "callee": "ref",
+          "lineNumber": 30
+        },
+        {
+          "caller": "useLiff",
+          "callee": "ref",
+          "lineNumber": 31
+        },
+        {
+          "caller": "useLiff",
+          "callee": "ref",
+          "lineNumber": 32
+        },
+        {
+          "caller": "useLiff",
+          "callee": "ref",
+          "lineNumber": 33
+        },
+        {
+          "caller": "init",
+          "callee": "liff.init",
+          "lineNumber": 37
+        },
+        {
+          "caller": "init",
+          "callee": "liff.isLoggedIn",
+          "lineNumber": 39
+        },
+        {
+          "caller": "init",
+          "callee": "liff.getAccessToken",
+          "lineNumber": 44
+        },
+        {
+          "caller": "init",
+          "callee": "liff.getProfile",
+          "lineNumber": 45
+        },
+        {
+          "caller": "init",
+          "callee": "console.error",
+          "lineNumber": 55
+        },
+        {
+          "caller": "closeWindow",
+          "callee": "liff.isInClient",
+          "lineNumber": 70
+        },
+        {
+          "caller": "closeWindow",
+          "callee": "liff.closeWindow",
+          "lineNumber": 71
+        },
+        {
+          "caller": "closeWindow",
+          "callee": "alert",
+          "lineNumber": 74
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/main.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 42,
+      "functions": [
+        {
+          "name": "initApp",
+          "startLine": 8,
+          "endLine": 43,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "initApp",
+          "callee": "useLiff",
+          "lineNumber": 11
+        },
+        {
+          "caller": "initApp",
+          "callee": "liff.init",
+          "lineNumber": 18
+        },
+        {
+          "caller": "initApp",
+          "callee": "createApp",
+          "lineNumber": 20
+        },
+        {
+          "caller": "initApp",
+          "callee": "app.use",
+          "lineNumber": 21
+        },
+        {
+          "caller": "initApp",
+          "callee": "app.mount",
+          "lineNumber": 22
+        },
+        {
+          "caller": "initApp",
+          "callee": "console.error",
+          "lineNumber": 24
+        },
+        {
+          "caller": "initApp",
+          "callee": "document.getElementById",
+          "lineNumber": 26
+        },
+        {
+          "caller": "initApp",
+          "callee": "document.createElement",
+          "lineNumber": 29
+        },
+        {
+          "caller": "initApp",
+          "callee": "document.createElement",
+          "lineNumber": 31
+        },
+        {
+          "caller": "initApp",
+          "callee": "document.createElement",
+          "lineNumber": 34
+        },
+        {
+          "caller": "initApp",
+          "callee": "document.createElement",
+          "lineNumber": 36
+        },
+        {
+          "caller": "initApp",
+          "callee": "wrapper.append",
+          "lineNumber": 39
+        },
+        {
+          "caller": "initApp",
+          "callee": "appElement.appendChild",
+          "lineNumber": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

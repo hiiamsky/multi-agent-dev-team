@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md",
+      "type": "document",
+      "name": "skeleton-architecture.md",
+      "filePath": ".github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md",
+      "summary": "Template skeleton for architecture documentation in threat modeling: system purpose, key components, component diagrams, top scenarios, technology stack, deployment model with exposure classification, and security infrastructure inventory.",
+      "tags": ["documentation", "skeleton-template", "threat-modeling", "architecture", "security"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md",
+      "type": "document",
+      "name": "skeleton-assessment.md",
+      "filePath": ".github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md",
+      "summary": "Template skeleton for security assessment reports: executive summary with risk rating, tiered action summary with CVSS prioritization, change summary for incremental analysis, analysis context, and classification reference for STRIDE-A, CVSS 4.0, CWE, and OWASP mappings.",
+      "tags": ["documentation", "skeleton-template", "threat-modeling", "assessment", "security"],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md",
+      "type": "document",
+      "name": "skeleton-dfd.md",
+      "filePath": ".github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md",
+      "summary": "Template skeleton for Data Flow Diagrams rendered in Mermaid: fixed theme variables, class definitions for process/external/datastore nodes, trust boundary subgraphs, and a mandatory post-DFD gate that triggers summary generation when node count exceeds thresholds.",
+      "tags": ["documentation", "skeleton-template", "threat-modeling", "dfd", "mermaid"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md",
+      "target": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md",
+      "target": "document:.github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

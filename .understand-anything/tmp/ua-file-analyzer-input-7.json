@@ -1,0 +1,9 @@
+{
+  "projectRoot": "/Users/skyhsieh/sky/skylab/product/mulAgent",
+  "batchFiles": [
+    {"path": ".github/skills/security-baseline/SKILL.md", "language": "markdown", "sizeLines": 96, "fileCategory": "docs"},
+    {"path": ".github/skills/security-baseline/owasp-api-top10.md", "language": "markdown", "sizeLines": 120, "fileCategory": "docs"},
+    {"path": ".github/skills/security-baseline/owasp-llm-top10.md", "language": "markdown", "sizeLines": 85, "fileCategory": "docs"}
+  ],
+  "batchImportData": {}
+}

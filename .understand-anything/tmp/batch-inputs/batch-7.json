@@ -1,0 +1,58 @@
+{
+  "batchIndex": 7,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": ".github/skills/security-baseline/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 91,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-api-top10.md",
+      "language": "markdown",
+      "sizeLines": 225,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-llm-top10.md",
+      "language": "markdown",
+      "sizeLines": 220,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-web-top10.md",
+      "language": "markdown",
+      "sizeLines": 200,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/pdpa-compliance.md",
+      "language": "markdown",
+      "sizeLines": 268,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/severity-matrix.md",
+      "language": "markdown",
+      "sizeLines": 178,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/security-baseline/supply-chain-tooling.md",
+      "language": "markdown",
+      "sizeLines": 186,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    ".github/skills/security-baseline/SKILL.md": [],
+    ".github/skills/security-baseline/owasp-api-top10.md": [],
+    ".github/skills/security-baseline/owasp-llm-top10.md": [],
+    ".github/skills/security-baseline/owasp-web-top10.md": [],
+    ".github/skills/security-baseline/pdpa-compliance.md": [],
+    ".github/skills/security-baseline/severity-matrix.md": [],
+    ".github/skills/security-baseline/supply-chain-tooling.md": []
+  },
+  "neighborMap": {}
+}

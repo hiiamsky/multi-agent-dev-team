@@ -1,0 +1,156 @@
+{
+  "batchIndex": 21,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/DeductInventoryHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftMenuServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 336,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/FlexMessageBuilderTests.cs",
+      "language": "csharp",
+      "sizeLines": 255,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/GetTodayMenuHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/InMemoryDraftSessionStoreTests.cs",
+      "language": "csharp",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/InventoryControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/LineSignatureValidatorTests.cs",
+      "language": "csharp",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/LineTokenServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/MenuControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 138,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/MockVegetablePricingServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/PriceValidationServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 153,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessAudioMessageHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessTextMessageHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/PublishMenuHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/SystemPromptsTests.cs",
+      "language": "csharp",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/UnpublishMenuHandlerTests.cs",
+      "language": "csharp",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/ValidationReplyServiceTests.cs",
+      "language": "csharp",
+      "sizeLines": 214,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/VeggieAlly.Application.Tests.csproj",
+      "language": "csproj",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/tests/VeggieAlly.Application.Tests/WebhookControllerTests.cs",
+      "language": "csharp",
+      "sizeLines": 222,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/VeggieAlly.slnx",
+      "language": "slnx",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/DeductInventoryHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftControllerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/DraftMenuServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/FlexMessageBuilderTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/GetTodayMenuHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/InMemoryDraftSessionStoreTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/InventoryControllerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/LineSignatureValidatorTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/LineTokenServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/MenuControllerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/MockVegetablePricingServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/PriceValidationServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessAudioMessageHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/ProcessTextMessageHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/PublishMenuHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/SystemPromptsTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/UnpublishMenuHandlerTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/ValidationReplyServiceTests.cs": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/VeggieAlly.Application.Tests.csproj": [],
+    "VeggieAlly/tests/VeggieAlly.Application.Tests/WebhookControllerTests.cs": [],
+    "VeggieAlly/VeggieAlly.slnx": []
+  },
+  "neighborMap": {}
+}

@@ -1,0 +1,127 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 4,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "VeggieAlly/Directory.Build.props",
+      "language": "props",
+      "fileCategory": "config",
+      "totalLines": 8,
+      "nonEmptyLines": 8,
+      "metrics": {}
+    },
+    {
+      "path": "VeggieAlly/VeggieAlly.slnx",
+      "language": "slnx",
+      "fileCategory": "config",
+      "totalLines": 11,
+      "nonEmptyLines": 11,
+      "metrics": {}
+    },
+    {
+      "path": "VeggieAlly/.gitignore",
+      "language": "gitignore",
+      "fileCategory": "config",
+      "totalLines": 282,
+      "nonEmptyLines": 227,
+      "metrics": {}
+    },
+    {
+      "path": "VeggieAlly/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 171,
+      "nonEmptyLines": 123,
+      "sections": [
+        {
+          "heading": "VeggieAlly 菜商神隊友",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "技術棧",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "系統架構",
+          "level": 2,
+          "line": 23
+        },
+        {
+          "heading": "快速啟動（開發環境）",
+          "level": 2,
+          "line": 37
+        },
+        {
+          "heading": "前置需求",
+          "level": 3,
+          "line": 39
+        },
+        {
+          "heading": "1. 啟動基礎服務（PostgreSQL + Redis）",
+          "level": 3,
+          "line": 45
+        },
+        {
+          "heading": "2. 設定環境變數",
+          "level": 3,
+          "line": 53
+        },
+        {
+          "heading": "3. 啟動 API",
+          "level": 3,
+          "line": 64
+        },
+        {
+          "heading": "4. 啟動前端（LIFF App）",
+          "level": 3,
+          "line": 73
+        },
+        {
+          "heading": "資料庫 Migration",
+          "level": 2,
+          "line": 83
+        },
+        {
+          "heading": "環境變數 / 設定",
+          "level": 2,
+          "line": 98
+        },
+        {
+          "heading": "測試",
+          "level": 2,
+          "line": 123
+        },
+        {
+          "heading": "單元測試",
+          "level": 3,
+          "line": 125
+        },
+        {
+          "heading": "E2E 測試（Playwright）",
+          "level": 3,
+          "line": 131
+        },
+        {
+          "heading": "專案目錄結構",
+          "level": 2,
+          "line": 147
+        },
+        {
+          "heading": "授權",
+          "level": 2,
+          "line": 169
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 16
+      }
+    }
+  ]
+}

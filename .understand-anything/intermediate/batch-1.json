@@ -1,0 +1,300 @@
+{
+  "nodes": [
+    {
+      "id": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "type": "file",
+      "name": "auth.ts",
+      "filePath": "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "summary": "E2E test authentication helper that exports tenant/user identifiers and a function to build auth headers for end-to-end API tests.",
+      "tags": ["test", "helper", "authentication", "e2e", "mock"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/auth.ts:testAuthHeaders",
+      "type": "function",
+      "name": "testAuthHeaders",
+      "filePath": "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "lineRange": [34, 46],
+      "summary": "Builds and returns authentication headers for E2E API requests using the provided tenant ID, user ID, and display name.",
+      "tags": ["test", "helper", "authentication", "mock"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "type": "file",
+      "name": "db.ts",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "summary": "Database test utility providing PostgreSQL pool and Redis connection management along with seed data constants and helper functions for test data setup and cache operations.",
+      "tags": ["test", "helper", "database", "redis", "e2e"],
+      "complexity": "complex",
+      "languageNotes": "Uses pg Pool singleton with ioredis singleton, parameterized queries for seed data and cache clearance. Contains functions for test fixture management including resetAndSeedTestData and seedDraftToRedis."
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:closeDatabasePool",
+      "type": "function",
+      "name": "closeDatabasePool",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [77, 86],
+      "summary": "Closes PostgreSQL pool and Redis connection, releasing resources and resetting singletons. Used in test teardown.",
+      "tags": ["test", "teardown", "cleanup", "database", "redis"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:resetAndSeedTestData",
+      "type": "function",
+      "name": "resetAndSeedTestData",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [120, 191],
+      "summary": "Resets database state and seeds test fixtures including menus and items using the PostgreSQL connection pool.",
+      "tags": ["test", "database", "seed-data", "fixture"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:seedDraftToRedis",
+      "type": "function",
+      "name": "seedDraftToRedis",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [264, 338],
+      "summary": "Serializes draft menu data and stores it in Redis for a given tenant, user, and date to simulate cache population.",
+      "tags": ["test", "cache", "redis", "seed-data"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:clearPublishedMenusForTenant",
+      "type": "function",
+      "name": "clearPublishedMenusForTenant",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [358, 406],
+      "summary": "Clears all published menu keys from Redis for a specific tenant using SCAN-based pattern matching.",
+      "tags": ["test", "cache", "redis", "cleanup"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:getItemRemainingQty",
+      "type": "function",
+      "name": "getItemRemainingQty",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [199, 206],
+      "summary": "Queries the database to retrieve the remaining quantity of a menu item by its ID.",
+      "tags": ["test", "database", "query", "inventory"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:getPublishedMenuByTenantAndDate",
+      "type": "function",
+      "name": "getPublishedMenuByTenantAndDate",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [416, 426],
+      "summary": "Retrieves a published menu from the database matching a given tenant and date.",
+      "tags": ["test", "database", "query", "menu"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:getPublishedItemsByMenuId",
+      "type": "function",
+      "name": "getPublishedItemsByMenuId",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [435, 443],
+      "summary": "Queries published_menu_items for all items belonging to a given menu ID.",
+      "tags": ["test", "database", "query", "menu"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:VeggieAlly/tests/e2e/helpers/db.ts:countPublishedMenusForTenantAndDate",
+      "type": "function",
+      "name": "countPublishedMenusForTenantAndDate",
+      "filePath": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "lineRange": [453, 463],
+      "summary": "Counts published menus for a given tenant and date, useful for duplicate-publish assertions.",
+      "tags": ["test", "database", "query", "assertion"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "type": "file",
+      "name": "inventory.spec.ts",
+      "filePath": "VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "summary": "Playwright E2E test suite for the inventory feature, exercising today's menu queries and stock deduction APIs with database double-verification of business state persistence.",
+      "tags": ["test", "e2e", "playwright", "api-test", "inventory"],
+      "complexity": "complex",
+      "languageNotes": "Uses Playwright request fixtures to hit the API directly, with beforeEach hooks to reset DB state for test isolation."
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "target": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "target": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "target": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/auth.ts:testAuthHeaders",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/auth.ts:testAuthHeaders",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:closeDatabasePool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:closeDatabasePool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:resetAndSeedTestData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:resetAndSeedTestData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:seedDraftToRedis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:seedDraftToRedis",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:clearPublishedMenusForTenant",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:clearPublishedMenusForTenant",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:getItemRemainingQty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:getItemRemainingQty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:getPublishedMenuByTenantAndDate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:getPublishedMenuByTenantAndDate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:getPublishedItemsByMenuId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:getPublishedItemsByMenuId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:countPublishedMenusForTenantAndDate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "function:VeggieAlly/tests/e2e/helpers/db.ts:countPublishedMenusForTenantAndDate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "target": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "target": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/auth.ts",
+      "target": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:VeggieAlly/tests/e2e/helpers/db.ts",
+      "target": "file:VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

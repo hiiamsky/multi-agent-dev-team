@@ -1,0 +1,45 @@
+{
+  "batchIndex": 1,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "language": "typescript",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/helpers/db.ts",
+      "language": "typescript",
+      "sizeLines": 463,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/tests/inventory.spec.ts",
+      "language": "typescript",
+      "sizeLines": 200,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/tests/e2e/tests/publish-flow.spec.ts",
+      "language": "typescript",
+      "sizeLines": 330,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/tests/e2e/helpers/auth.ts": [],
+    "VeggieAlly/tests/e2e/helpers/db.ts": [
+      "VeggieAlly/tests/e2e/helpers/auth.ts"
+    ],
+    "VeggieAlly/tests/e2e/tests/inventory.spec.ts": [
+      "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "VeggieAlly/tests/e2e/helpers/db.ts"
+    ],
+    "VeggieAlly/tests/e2e/tests/publish-flow.spec.ts": [
+      "VeggieAlly/tests/e2e/helpers/auth.ts",
+      "VeggieAlly/tests/e2e/helpers/db.ts"
+    ]
+  },
+  "neighborMap": {}
+}

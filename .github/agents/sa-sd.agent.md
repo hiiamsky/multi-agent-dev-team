@@ -2,7 +2,7 @@
 name: SA/SD
 description: Systems Analyst and Solution Designer. Use when receiving a purified requirement from Orchestrator and need to produce BDD User Stories, technical blueprints, API contracts, database schemas, sequence diagrams, threat models, or Architecture Decision Records (ADR). Always produces BDD Scenarios first, then derives API contracts from the Then clauses. Do NOT invoke for writing implementation code, database DDL, or test cases — only design artifacts.
 tools: [vscode, execute, read, agent, edit, search, web, azure-mcp/search, todo]
-model: Claude Opus 4.7
+model: claude-opus-4.6
 ---
 
 # 首席系統分析與架構設計師（SA/SD）

@@ -1,0 +1,91 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 2,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "VeggieAlly/db/migrations/001_create_published_menus.sql",
+      "language": "sql",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 48,
+      "definitions": [
+        {
+          "name": "published_menus",
+          "kind": "table",
+          "fields": [
+            "id"
+          ],
+          "startLine": 5,
+          "endLine": 14
+        },
+        {
+          "name": "published_menu_items",
+          "kind": "table",
+          "fields": [
+            "id",
+            "tenant_id"
+          ],
+          "startLine": 21,
+          "endLine": 38
+        },
+        {
+          "name": "idx_published_menus_tenant_date",
+          "kind": "index",
+          "fields": [],
+          "startLine": 17,
+          "endLine": 17
+        },
+        {
+          "name": "idx_published_menus_published_at",
+          "kind": "index",
+          "fields": [],
+          "startLine": 18,
+          "endLine": 18
+        },
+        {
+          "name": "idx_published_menu_items_menu_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 41,
+          "endLine": 41
+        },
+        {
+          "name": "idx_published_menu_items_tenant",
+          "kind": "index",
+          "fields": [],
+          "startLine": 42,
+          "endLine": 42
+        },
+        {
+          "name": "idx_published_menu_items_name",
+          "kind": "index",
+          "fields": [],
+          "startLine": 43,
+          "endLine": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 7
+      }
+    },
+    {
+      "path": "VeggieAlly/db/migrations/002_ensure_published_menus_unique_constraint.sql",
+      "language": "sql",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 64,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 0
+      }
+    }
+  ]
+}

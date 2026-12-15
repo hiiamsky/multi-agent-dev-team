@@ -1,0 +1,184 @@
+{
+  "batchIndex": 18,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageCommand.cs",
+      "language": "csharp",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageHandler.cs",
+      "language": "csharp",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryCommand.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryHandler.cs",
+      "language": "csharp",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuHandler.cs",
+      "language": "csharp",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuQuery.cs",
+      "language": "csharp",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuCommand.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuHandler.cs",
+      "language": "csharp",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuCommand.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuHandler.cs",
+      "language": "csharp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Prompts/SystemPrompts.cs",
+      "language": "csharp",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/DraftMenuService.cs",
+      "language": "csharp",
+      "sizeLines": 146,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessage/FlexMessageTypes.cs",
+      "language": "csharp",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessageBuilder.cs",
+      "language": "csharp",
+      "sizeLines": 742,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/PriceValidationService.cs",
+      "language": "csharp",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Services/ValidationReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/VeggieAlly.Application.csproj",
+      "language": "csproj",
+      "sizeLines": 15,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Abstractions/IDraftSessionStore.cs",
+      "language": "csharp",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineContentService.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Exceptions/InsufficientStockException.cs",
+      "language": "csharp",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuAlreadyPublishedException.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuNotPublishedException.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftItem.cs",
+      "language": "csharp",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftMenuSession.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessText/ProcessTextMessageHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/DeductInventory/DeductInventoryHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/GetToday/GetTodayMenuQuery.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Publish/PublishMenuHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Menu/Unpublish/UnpublishMenuHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Prompts/SystemPrompts.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/DraftMenuService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessage/FlexMessageTypes.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/FlexMessageBuilder.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/PriceValidationService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Services/ValidationReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/VeggieAlly.Application.csproj": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Abstractions/IDraftSessionStore.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineContentService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Abstractions/ILineReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Exceptions/InsufficientStockException.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuAlreadyPublishedException.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Exceptions/MenuNotPublishedException.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftItem.cs": [],
+    "VeggieAlly/src/VeggieAlly.Domain/Models/Draft/DraftMenuSession.cs": []
+  },
+  "neighborMap": {}
+}

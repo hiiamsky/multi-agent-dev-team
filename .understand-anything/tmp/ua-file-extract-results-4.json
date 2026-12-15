@@ -1,0 +1,224 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "VeggieAlly/docker-compose.test.yml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 73,
+      "nonEmptyLines": 70,
+      "sections": [
+        {
+          "heading": "services",
+          "level": 1,
+          "line": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "VeggieAlly/docker-compose.yml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 43,
+      "nonEmptyLines": 40,
+      "sections": [
+        {
+          "heading": "services",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "volumes",
+          "level": 1,
+          "line": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "VeggieAlly/Dockerfile",
+      "language": "dockerfile",
+      "fileCategory": "infra",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "services": [
+        {
+          "name": "base",
+          "image": "mcr.microsoft.com/dotnet/aspnet:10.0",
+          "ports": [
+            8080,
+            8081
+          ],
+          "startLine": 3,
+          "endLine": 8
+        },
+        {
+          "name": "build",
+          "image": "mcr.microsoft.com/dotnet/sdk:10.0",
+          "ports": [],
+          "startLine": 9,
+          "endLine": 21
+        },
+        {
+          "name": "publish",
+          "image": "build",
+          "ports": [],
+          "startLine": 22,
+          "endLine": 25
+        },
+        {
+          "name": "final",
+          "image": "base",
+          "ports": [],
+          "startLine": 26,
+          "endLine": 29
+        }
+      ],
+      "steps": [
+        {
+          "name": "FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS base",
+          "startLine": 3,
+          "endLine": 3
+        },
+        {
+          "name": "USER $APP_UID",
+          "startLine": 4,
+          "endLine": 4
+        },
+        {
+          "name": "WORKDIR /app",
+          "startLine": 5,
+          "endLine": 5
+        },
+        {
+          "name": "EXPOSE 8080",
+          "startLine": 6,
+          "endLine": 6
+        },
+        {
+          "name": "EXPOSE 8081",
+          "startLine": 7,
+          "endLine": 7
+        },
+        {
+          "name": "FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build",
+          "startLine": 9,
+          "endLine": 9
+        },
+        {
+          "name": "ARG BUILD_CONFIGURATION=Release",
+          "startLine": 10,
+          "endLine": 10
+        },
+        {
+          "name": "WORKDIR /src",
+          "startLine": 11,
+          "endLine": 11
+        },
+        {
+          "name": "COPY [\"Directory.Build.props\", \"Directory.Build.props\"]",
+          "startLine": 12,
+          "endLine": 12
+        },
+        {
+          "name": "COPY [\"src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.csproj\", \"src/Vegg",
+          "startLine": 13,
+          "endLine": 13
+        },
+        {
+          "name": "COPY [\"src/VeggieAlly.Application/VeggieAlly.Application.csproj\",",
+          "startLine": 14,
+          "endLine": 14
+        },
+        {
+          "name": "COPY [\"src/VeggieAlly.Domain/VeggieAlly.Domain.csproj\", \"src/Vegg",
+          "startLine": 15,
+          "endLine": 15
+        },
+        {
+          "name": "COPY [\"src/VeggieAlly.Infrastructure/VeggieAlly.Infrastructure.cs",
+          "startLine": 16,
+          "endLine": 16
+        },
+        {
+          "name": "RUN dotnet restore \"src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.cspr",
+          "startLine": 17,
+          "endLine": 17
+        },
+        {
+          "name": "COPY . .",
+          "startLine": 18,
+          "endLine": 18
+        },
+        {
+          "name": "WORKDIR \"/src/src/VeggieAlly.WebAPI\"",
+          "startLine": 19,
+          "endLine": 19
+        },
+        {
+          "name": "RUN dotnet build \"VeggieAlly.WebAPI.csproj\" -c $BUILD_CONFIGURAT",
+          "startLine": 20,
+          "endLine": 20
+        },
+        {
+          "name": "FROM build AS publish",
+          "startLine": 22,
+          "endLine": 22
+        },
+        {
+          "name": "ARG BUILD_CONFIGURATION=Release",
+          "startLine": 23,
+          "endLine": 23
+        },
+        {
+          "name": "RUN dotnet publish \"VeggieAlly.WebAPI.csproj\" -c $BUILD_CONFIGUR",
+          "startLine": 24,
+          "endLine": 24
+        },
+        {
+          "name": "FROM base AS final",
+          "startLine": 26,
+          "endLine": 26
+        },
+        {
+          "name": "WORKDIR /app",
+          "startLine": 27,
+          "endLine": 27
+        },
+        {
+          "name": "COPY --from=publish /app/publish .",
+          "startLine": 28,
+          "endLine": 28
+        },
+        {
+          "name": "ENTRYPOINT [\"dotnet\", \"VeggieAlly.WebAPI.dll\"]",
+          "startLine": 29,
+          "endLine": 29
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "serviceCount": 4,
+        "stepCount": 24
+      }
+    }
+  ]
+}

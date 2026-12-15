@@ -1,0 +1,58 @@
+{
+  "batchIndex": 8,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": ".github/skills/threat-model-analyst/references/analysis-principles.md",
+      "language": "markdown",
+      "sizeLines": 421,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/diagram-conventions.md",
+      "language": "markdown",
+      "sizeLines": 491,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "language": "markdown",
+      "sizeLines": 708,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/orchestrator.md",
+      "language": "markdown",
+      "sizeLines": 593,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/output-formats.md",
+      "language": "markdown",
+      "sizeLines": 1062,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/tmt-element-taxonomy.md",
+      "language": "markdown",
+      "sizeLines": 187,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/verification-checklist.md",
+      "language": "markdown",
+      "sizeLines": 639,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    ".github/skills/threat-model-analyst/references/analysis-principles.md": [],
+    ".github/skills/threat-model-analyst/references/diagram-conventions.md": [],
+    ".github/skills/threat-model-analyst/references/incremental-orchestrator.md": [],
+    ".github/skills/threat-model-analyst/references/orchestrator.md": [],
+    ".github/skills/threat-model-analyst/references/output-formats.md": [],
+    ".github/skills/threat-model-analyst/references/tmt-element-taxonomy.md": [],
+    ".github/skills/threat-model-analyst/references/verification-checklist.md": []
+  },
+  "neighborMap": {}
+}

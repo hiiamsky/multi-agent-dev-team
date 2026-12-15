@@ -1,0 +1,192 @@
+{
+  "batchIndex": 17,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/liff-app/src/components/ErrorPage.vue",
+      "language": "vue",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/MenuItem.vue",
+      "language": "vue",
+      "sizeLines": 190,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/NumPad.vue",
+      "language": "vue",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/components/Toast.vue",
+      "language": "vue",
+      "sizeLines": 140,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/composables/useApi.ts",
+      "language": "typescript",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/styles/global.css",
+      "language": "css",
+      "sizeLines": 265,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/types/api.ts",
+      "language": "typescript",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/vite.config.ts",
+      "language": "typescript",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/vitest.config.ts",
+      "language": "typescript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/README.md",
+      "language": "markdown",
+      "sizeLines": 171,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IDraftMenuService.cs",
+      "language": "csharp",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IFlexMessageBuilder.cs",
+      "language": "csharp",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILiffConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILineTokenService.cs",
+      "language": "csharp",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPriceValidationService.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuCache.cs",
+      "language": "csharp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuRepository.cs",
+      "language": "csharp",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ITenantConfigService.cs",
+      "language": "csharp",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IValidationReplyService.cs",
+      "language": "csharp",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IVegetablePricingService.cs",
+      "language": "csharp",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/DependencyInjection.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemCommand.cs",
+      "language": "csharp",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemHandler.cs",
+      "language": "csharp",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageCommand.cs",
+      "language": "csharp",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageHandler.cs",
+      "language": "csharp",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/liff-app/src/components/ErrorPage.vue": [],
+    "VeggieAlly/liff-app/src/components/MenuItem.vue": [],
+    "VeggieAlly/liff-app/src/components/NumPad.vue": [],
+    "VeggieAlly/liff-app/src/components/Toast.vue": [],
+    "VeggieAlly/liff-app/src/composables/useApi.ts": [],
+    "VeggieAlly/liff-app/src/styles/global.css": [],
+    "VeggieAlly/liff-app/src/types/api.ts": [],
+    "VeggieAlly/liff-app/vite.config.ts": [],
+    "VeggieAlly/liff-app/vitest.config.ts": [],
+    "VeggieAlly/README.md": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IDraftMenuService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IFlexMessageBuilder.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILiffConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ILineTokenService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPriceValidationService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuCache.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IPublishedMenuRepository.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/ITenantConfigService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IValidationReplyService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Common/Interfaces/IVegetablePricingService.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/DependencyInjection.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/Draft/CorrectItem/CorrectDraftItemHandler.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageCommand.cs": [],
+    "VeggieAlly/src/VeggieAlly.Application/LineEvents/ProcessAudio/ProcessAudioMessageHandler.cs": []
+  },
+  "neighborMap": {
+    "VeggieAlly/liff-app/src/styles/global.css": [
+      {
+        "path": "VeggieAlly/liff-app/src/main.ts",
+        "batchIndex": 2,
+        "symbols": []
+      }
+    ]
+  }
+}

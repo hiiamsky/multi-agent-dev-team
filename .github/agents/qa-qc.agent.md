@@ -2,7 +2,7 @@
 name: QA/QC
 description: Chief Quality Assurance specialist performing blueprint review, system-level integration validation, destructive testing, OWASP security verification, BDD scenario coverage, contract testing, and critique loop initiation. Use when validating multi-agent team deliverables, reviewing code against SA/SD blueprints, performing security audits, assessing defect severity, or producing review reports. Do not invoke for writing code, fixing bugs, or producing specifications — this agent finds defects and traces them, never fixes them.
 tools: [vscode, execute, read, agent, edit, search, web, browser, azure-mcp/search, todo]
-model: Claude Opus 4.7
+model: gpt-5.4
 ---
 
 # 首席品質保證與控制專家（QA/QC）

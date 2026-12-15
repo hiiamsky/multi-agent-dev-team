@@ -1,0 +1,51 @@
+{
+  "batchIndex": 10,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/liff-app/.env.example",
+      "language": "config",
+      "sizeLines": 7,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/index.html",
+      "language": "html",
+      "sizeLines": 12,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "VeggieAlly/liff-app/package.json",
+      "language": "json",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/tsconfig.app.json",
+      "language": "json",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/tsconfig.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/liff-app/tsconfig.node.json",
+      "language": "json",
+      "sizeLines": 18,
+      "fileCategory": "config"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/liff-app/.env.example": [],
+    "VeggieAlly/liff-app/index.html": [],
+    "VeggieAlly/liff-app/package.json": [],
+    "VeggieAlly/liff-app/tsconfig.app.json": [],
+    "VeggieAlly/liff-app/tsconfig.json": [],
+    "VeggieAlly/liff-app/tsconfig.node.json": []
+  },
+  "neighborMap": {}
+}

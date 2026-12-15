@@ -1,0 +1,37 @@
+{
+  "batchIndex": 14,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "docs/specs/adr/ADR-000-template.md",
+      "language": "markdown",
+      "sizeLines": 51,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-001-multi-agent-workflow-progressive-adoption.md",
+      "language": "markdown",
+      "sizeLines": 156,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-002-qa-qc-blueprint-review-gate.md",
+      "language": "markdown",
+      "sizeLines": 181,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/specs/adr/ADR-003-agent-governance-simplification.md",
+      "language": "markdown",
+      "sizeLines": 83,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "docs/specs/adr/ADR-000-template.md": [],
+    "docs/specs/adr/ADR-001-multi-agent-workflow-progressive-adoption.md": [],
+    "docs/specs/adr/ADR-002-qa-qc-blueprint-review-gate.md": [],
+    "docs/specs/adr/ADR-003-agent-governance-simplification.md": []
+  },
+  "neighborMap": {}
+}

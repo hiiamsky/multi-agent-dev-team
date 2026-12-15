@@ -1,0 +1,72 @@
+{
+  "batchIndex": 9,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md",
+      "language": "markdown",
+      "sizeLines": 133,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md",
+      "language": "markdown",
+      "sizeLines": 273,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md",
+      "language": "markdown",
+      "sizeLines": 68,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-findings.md",
+      "language": "markdown",
+      "sizeLines": 197,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-incremental-html.md",
+      "language": "markdown",
+      "sizeLines": 150,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-inventory.md",
+      "language": "markdown",
+      "sizeLines": 139,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-stride-analysis.md",
+      "language": "markdown",
+      "sizeLines": 106,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-summary-dfd.md",
+      "language": "markdown",
+      "sizeLines": 62,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/skeletons/skeleton-threatmodel.md",
+      "language": "markdown",
+      "sizeLines": 65,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-architecture.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-assessment.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-dfd.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-findings.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-incremental-html.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-inventory.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-stride-analysis.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-summary-dfd.md": [],
+    ".github/skills/threat-model-analyst/references/skeletons/skeleton-threatmodel.md": []
+  },
+  "neighborMap": {}
+}

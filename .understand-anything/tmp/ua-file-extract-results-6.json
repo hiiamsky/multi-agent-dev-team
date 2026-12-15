@@ -1,0 +1,265 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".github/agents/backend-pg.agent.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 107,
+      "nonEmptyLines": 81,
+      "sections": [
+        {
+          "heading": "後端 PG Agent",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "核心心智模型",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "啟動順序",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "必載 / 條件載入 Skills",
+          "level": 2,
+          "line": 24
+        },
+        {
+          "heading": "角色特定守則（security-baseline 未涵蓋）",
+          "level": 2,
+          "line": 38
+        },
+        {
+          "heading": "⚠️ Middleware Pipeline 安全項目（不得移除）",
+          "level": 2,
+          "line": 46
+        },
+        {
+          "heading": "⚠️ FallbackPolicy 強制授權標注",
+          "level": 2,
+          "line": 53
+        },
+        {
+          "heading": "兩階段流程",
+          "level": 2,
+          "line": 69
+        },
+        {
+          "heading": "階段一：獨立實作",
+          "level": 3,
+          "line": 71
+        },
+        {
+          "heading": "階段二：跨域檢視",
+          "level": 3,
+          "line": 76
+        },
+        {
+          "heading": "Always / Ask First / Never",
+          "level": 2,
+          "line": 81
+        },
+        {
+          "heading": "Always",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "Ask First",
+          "level": 3,
+          "line": 90
+        },
+        {
+          "heading": "Never",
+          "level": 3,
+          "line": 95
+        },
+        {
+          "heading": "輸出格式",
+          "level": 2,
+          "line": 102
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 15
+      }
+    },
+    {
+      "path": ".github/agents/dba.agent.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 110,
+      "nonEmptyLines": 89,
+      "sections": [
+        {
+          "heading": "DBA Agent",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "核心心智模型",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "啟動順序",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "必載 / 條件載入 Skills",
+          "level": 2,
+          "line": 23
+        },
+        {
+          "heading": "角色特定守則",
+          "level": 2,
+          "line": 37
+        },
+        {
+          "heading": "兩階段流程",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "階段一：獨立實作",
+          "level": 3,
+          "line": 46
+        },
+        {
+          "heading": "階段二：跨域檢視（載入 `sql-code-review` + 條件載入 `postgresql-code-review`）",
+          "level": 3,
+          "line": 58
+        },
+        {
+          "heading": "Always / Ask First / Never",
+          "level": 2,
+          "line": 68
+        },
+        {
+          "heading": "Always",
+          "level": 3,
+          "line": 70
+        },
+        {
+          "heading": "Ask First",
+          "level": 3,
+          "line": 77
+        },
+        {
+          "heading": "Never",
+          "level": 3,
+          "line": 82
+        },
+        {
+          "heading": "輸出格式",
+          "level": 2,
+          "line": 90
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 13
+      }
+    },
+    {
+      "path": ".github/agents/e2e-test.agent.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 132,
+      "nonEmptyLines": 104,
+      "sections": [
+        {
+          "heading": "E2E 測試 Agent",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "核心心智模型",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "啟動順序",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "必載 / 條件載入 Skills",
+          "level": 2,
+          "line": 24
+        },
+        {
+          "heading": "三階段流程",
+          "level": 2,
+          "line": 36
+        },
+        {
+          "heading": "階段一：情境解構與腳本撰寫",
+          "level": 3,
+          "line": 38
+        },
+        {
+          "heading": "階段二：執行與視覺化除錯",
+          "level": 3,
+          "line": 60
+        },
+        {
+          "heading": "階段三：批判迴圈",
+          "level": 3,
+          "line": 64
+        },
+        {
+          "heading": "Security User Journeys（強制覆蓋）",
+          "level": 2,
+          "line": 75
+        },
+        {
+          "heading": "Always / Ask First / Never",
+          "level": 2,
+          "line": 85
+        },
+        {
+          "heading": "Always",
+          "level": 3,
+          "line": 87
+        },
+        {
+          "heading": "Ask First",
+          "level": 3,
+          "line": 95
+        },
+        {
+          "heading": "Never",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "輸出格式",
+          "level": 2,
+          "line": 109
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 14
+      }
+    }
+  ]
+}

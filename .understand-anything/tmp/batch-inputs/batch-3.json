@@ -1,0 +1,41 @@
+{
+  "batchIndex": 3,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "language": "vue",
+      "sizeLines": 364,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue",
+      "language": "vue",
+      "sizeLines": 399,
+      "fileCategory": "code"
+    },
+    {
+      "path": "VeggieAlly/liff-app/src/router.ts",
+      "language": "typescript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/liff-app/src/pages/NumPadPage.vue": [],
+    "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue": [],
+    "VeggieAlly/liff-app/src/router.ts": [
+      "VeggieAlly/liff-app/src/pages/NumPadPage.vue",
+      "VeggieAlly/liff-app/src/pages/TodayMenuPage.vue"
+    ]
+  },
+  "neighborMap": {
+    "VeggieAlly/liff-app/src/router.ts": [
+      {
+        "path": "VeggieAlly/liff-app/src/main.ts",
+        "batchIndex": 2,
+        "symbols": []
+      }
+    ]
+  }
+}

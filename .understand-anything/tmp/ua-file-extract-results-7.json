@@ -1,0 +1,215 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".github/skills/security-baseline/SKILL.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 92,
+      "nonEmptyLines": 69,
+      "sections": [
+        {
+          "heading": "安全基線（跨 Agent 共用）",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "核心原則（全域強制，所有 Agent 適用）",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "適用對象對照表",
+          "level": 2,
+          "line": 19
+        },
+        {
+          "heading": "三層 OWASP 規則的呼叫時機",
+          "level": 2,
+          "line": 31
+        },
+        {
+          "heading": "缺陷分級與阻擋規則",
+          "level": 2,
+          "line": 48
+        },
+        {
+          "heading": "子檔案清單",
+          "level": 2,
+          "line": 56
+        },
+        {
+          "heading": "斷鏈防護規則",
+          "level": 2,
+          "line": 69
+        },
+        {
+          "heading": "更新機制",
+          "level": 2,
+          "line": 86
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-api-top10.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 225,
+      "nonEmptyLines": 172,
+      "sections": [
+        {
+          "heading": "OWASP API Security Top 10:2023",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "API1:2023 — Broken Object Level Authorization（BOLA）",
+          "level": 2,
+          "line": 17
+        },
+        {
+          "heading": "API2:2023 — Broken Authentication",
+          "level": 2,
+          "line": 39
+        },
+        {
+          "heading": "API3:2023 — Broken Object Property Level Authorization",
+          "level": 2,
+          "line": 54
+        },
+        {
+          "heading": "API4:2023 — Unrestricted Resource Consumption",
+          "level": 2,
+          "line": 90
+        },
+        {
+          "heading": "API5:2023 — Broken Function Level Authorization（BFLA）",
+          "level": 2,
+          "line": 111
+        },
+        {
+          "heading": "API6:2023 — Unrestricted Access to Sensitive Business Flows（2023 新增）",
+          "level": 2,
+          "line": 130
+        },
+        {
+          "heading": "API7:2023 — Server-Side Request Forgery（SSRF）",
+          "level": 2,
+          "line": 152
+        },
+        {
+          "heading": "API8:2023 — Security Misconfiguration",
+          "level": 2,
+          "line": 175
+        },
+        {
+          "heading": "API9:2023 — Improper Inventory Management",
+          "level": 2,
+          "line": 187
+        },
+        {
+          "heading": "API10:2023 — Unsafe Consumption of APIs",
+          "level": 2,
+          "line": 206
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 11
+      }
+    },
+    {
+      "path": ".github/skills/security-baseline/owasp-llm-top10.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 220,
+      "nonEmptyLines": 163,
+      "sections": [
+        {
+          "heading": "OWASP Top 10 for LLM Applications:2025",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "LLM01:2025 — Prompt Injection（連續兩版榜首）",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "LLM02:2025 — Sensitive Information Disclosure（2025 版從第 6 升至第 2）",
+          "level": 2,
+          "line": 46
+        },
+        {
+          "heading": "LLM03:2025 — Supply Chain",
+          "level": 2,
+          "line": 65
+        },
+        {
+          "heading": "LLM04:2025 — Data and Model Poisoning",
+          "level": 2,
+          "line": 81
+        },
+        {
+          "heading": "LLM05:2025 — Improper Output Handling",
+          "level": 2,
+          "line": 93
+        },
+        {
+          "heading": "LLM06:2025 — Excessive Agency（2025 版大幅擴展，對本系統最重要）",
+          "level": 2,
+          "line": 109
+        },
+        {
+          "heading": "三個根因",
+          "level": 3,
+          "line": 113
+        },
+        {
+          "heading": "對應本 multi-agent 系統的設計規範",
+          "level": 3,
+          "line": 119
+        },
+        {
+          "heading": "LLM07:2025 — System Prompt Leakage（2025 新增）",
+          "level": 2,
+          "line": 148
+        },
+        {
+          "heading": "LLM08:2025 — Vector and Embedding Weaknesses（2025 新增）",
+          "level": 2,
+          "line": 168
+        },
+        {
+          "heading": "LLM09:2025 — Misinformation（原 Overreliance 改名）",
+          "level": 2,
+          "line": 181
+        },
+        {
+          "heading": "LLM10:2025 — Unbounded Consumption",
+          "level": 2,
+          "line": 205
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 13
+      }
+    }
+  ]
+}

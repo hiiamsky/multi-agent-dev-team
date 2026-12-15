@@ -1,0 +1,520 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".github/skills/threat-model-analyst/references/analysis-principles.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 421,
+      "nonEmptyLines": 316,
+      "sections": [
+        {
+          "heading": "Analysis Principles — Security Analysis Methodology",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "⛔ CRITICAL: Verify Before Flagging",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Three-Step Verification",
+          "level": 3,
+          "line": 11
+        },
+        {
+          "heading": "Evidence Quality Requirements",
+          "level": 3,
+          "line": 31
+        },
+        {
+          "heading": "Security Infrastructure Inventory",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "Security Analysis Lenses",
+          "level": 2,
+          "line": 57
+        },
+        {
+          "heading": "Comprehensive Coverage Requirements",
+          "level": 2,
+          "line": 67
+        },
+        {
+          "heading": "Sidecar Security Analysis",
+          "level": 3,
+          "line": 71
+        },
+        {
+          "heading": "Technology-Specific Security Checklist",
+          "level": 2,
+          "line": 139
+        },
+        {
+          "heading": "OWASP Top 10:2025 Checklist",
+          "level": 2,
+          "line": 167
+        },
+        {
+          "heading": "Platform Security Defaults Reference",
+          "level": 2,
+          "line": 188
+        },
+        {
+          "heading": "Exploitability Tiers",
+          "level": 2,
+          "line": 211
+        },
+        {
+          "heading": "Tier Assignment Rules",
+          "level": 3,
+          "line": 221
+        },
+        {
+          "heading": "⛔ Prerequisite Determination (MANDATORY — Evidence-Based, Not Judgment-Based)",
+          "level": 3,
+          "line": 244
+        },
+        {
+          "heading": "CVSS-to-Tier Consistency Check (MANDATORY)",
+          "level": 3,
+          "line": 301
+        },
+        {
+          "heading": "Deployment Context Affects Tier Classification",
+          "level": 3,
+          "line": 320
+        },
+        {
+          "heading": "Finding Classification",
+          "level": 2,
+          "line": 368
+        },
+        {
+          "heading": "Severity Standards",
+          "level": 2,
+          "line": 385
+        },
+        {
+          "heading": "SDL Bugbar Severity",
+          "level": 3,
+          "line": 387
+        },
+        {
+          "heading": "CVSS 4.0 Score",
+          "level": 3,
+          "line": 390
+        },
+        {
+          "heading": "CWE",
+          "level": 3,
+          "line": 394
+        },
+        {
+          "heading": "OWASP",
+          "level": 3,
+          "line": 398
+        },
+        {
+          "heading": "Remediation Effort",
+          "level": 3,
+          "line": 403
+        },
+        {
+          "heading": "STRIDE Scope Rule",
+          "level": 3,
+          "line": 408
+        },
+        {
+          "heading": "Mitigation Type (OWASP-aligned)",
+          "level": 3,
+          "line": 415
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 25
+      }
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/diagram-conventions.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 491,
+      "nonEmptyLines": 361,
+      "sections": [
+        {
+          "heading": "Diagram Conventions — Mermaid Diagrams for Threat Models & Architecture",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "⛔ CRITICAL RULES — READ BEFORE DRAWING ANY DIAGRAM",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Rule 1: Kubernetes Sidecar Co-location (MANDATORY)",
+          "level": 3,
+          "line": 11
+        },
+        {
+          "heading": "Rule 2: No Intra-Pod Flows (MANDATORY)",
+          "level": 3,
+          "line": 33
+        },
+        {
+          "heading": "Rule 3: Cross-Boundary Sidecar Flows Originate from Host Container",
+          "level": 3,
+          "line": 44
+        },
+        {
+          "heading": "Rule 4: Element Table — No Separate Sidecar Rows",
+          "level": 3,
+          "line": 59
+        },
+        {
+          "heading": "Pre-Render Checklist (VERIFY BEFORE FINALIZING)",
+          "level": 2,
+          "line": 72
+        },
+        {
+          "heading": "Color Palette",
+          "level": 2,
+          "line": 89
+        },
+        {
+          "heading": "Design Rationale",
+          "level": 3,
+          "line": 104
+        },
+        {
+          "heading": "Forced White Background (REQUIRED)",
+          "level": 2,
+          "line": 117
+        },
+        {
+          "heading": "Flowchart Init Block",
+          "level": 3,
+          "line": 123
+        },
+        {
+          "heading": "Arrow / Link Default Styling",
+          "level": 3,
+          "line": 133
+        },
+        {
+          "heading": "Sequence Diagram Init Block",
+          "level": 3,
+          "line": 141
+        },
+        {
+          "heading": "Diagram Type: Threat Model (DFD)",
+          "level": 2,
+          "line": 160
+        },
+        {
+          "heading": "`.mmd` File Format — CRITICAL",
+          "level": 3,
+          "line": 164
+        },
+        {
+          "heading": "ClassDef & Shapes",
+          "level": 3,
+          "line": 174
+        },
+        {
+          "heading": "Trust Boundary Styling",
+          "level": 3,
+          "line": 188
+        },
+        {
+          "heading": "Flow Labels",
+          "level": 3,
+          "line": 197
+        },
+        {
+          "heading": "Data Flow IDs",
+          "level": 3,
+          "line": 204
+        },
+        {
+          "heading": "Complete DFD Template",
+          "level": 3,
+          "line": 209
+        },
+        {
+          "heading": "Kubernetes DFD Template (With Sidecars)",
+          "level": 3,
+          "line": 232
+        },
+        {
+          "heading": "Diagram Type: Architecture",
+          "level": 2,
+          "line": 274
+        },
+        {
+          "heading": "ClassDef & Shapes",
+          "level": 3,
+          "line": 278
+        },
+        {
+          "heading": "Layer Grouping Styling (NOT trust boundaries)",
+          "level": 3,
+          "line": 293
+        },
+        {
+          "heading": "Flow Conventions",
+          "level": 3,
+          "line": 305
+        },
+        {
+          "heading": "Kubernetes Pods in Architecture Diagrams",
+          "level": 3,
+          "line": 311
+        },
+        {
+          "heading": "Key Difference from DFD",
+          "level": 3,
+          "line": 319
+        },
+        {
+          "heading": "Complete Architecture Diagram Template",
+          "level": 3,
+          "line": 323
+        },
+        {
+          "heading": "Kubernetes Architecture Template",
+          "level": 3,
+          "line": 354
+        },
+        {
+          "heading": "Sequence Diagram Rules",
+          "level": 2,
+          "line": 383
+        },
+        {
+          "heading": "Complete Sequence Diagram Example",
+          "level": 3,
+          "line": 395
+        },
+        {
+          "heading": "Summary Diagram Rules",
+          "level": 2,
+          "line": 421
+        },
+        {
+          "heading": "Naming Conventions",
+          "level": 2,
+          "line": 441
+        },
+        {
+          "heading": "Quick Reference - Shapes",
+          "level": 2,
+          "line": 458
+        },
+        {
+          "heading": "Quick Reference - Flows",
+          "level": 2,
+          "line": 466
+        },
+        {
+          "heading": "Quick Reference - Boundaries",
+          "level": 2,
+          "line": 473
+        },
+        {
+          "heading": "STRIDE Analysis — Sidecar Implications",
+          "level": 2,
+          "line": 484
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 37
+      }
+    },
+    {
+      "path": ".github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 708,
+      "nonEmptyLines": 555,
+      "sections": [
+        {
+          "heading": "Incremental Orchestrator — Threat Model Update Workflow",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "⚡ Context Budget — Read Files Selectively",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "When to Use This Workflow",
+          "level": 2,
+          "line": 15
+        },
+        {
+          "heading": "Inputs",
+          "level": 2,
+          "line": 34
+        },
+        {
+          "heading": "Phase 0: Setup & Validation",
+          "level": 2,
+          "line": 47
+        },
+        {
+          "heading": "Phase 1: Load Old Report Skeleton",
+          "level": 2,
+          "line": 95
+        },
+        {
+          "heading": "Phase 2: Per-Component Change Detection",
+          "level": 2,
+          "line": 118
+        },
+        {
+          "heading": "Phase 3: Scan for New Components",
+          "level": 2,
+          "line": 161
+        },
+        {
+          "heading": "Phase 4: Generate Report Files",
+          "level": 2,
+          "line": 187
+        },
+        {
+          "heading": "4a. 0.1-architecture.md",
+          "level": 3,
+          "line": 199
+        },
+        {
+          "heading": "4b. 1.1-threatmodel.mmd (DFD)",
+          "level": 3,
+          "line": 220
+        },
+        {
+          "heading": "4c. 1-threatmodel.md",
+          "level": 3,
+          "line": 233
+        },
+        {
+          "heading": "4d. 2-stride-analysis.md",
+          "level": 3,
+          "line": 243
+        },
+        {
+          "heading": "4e. 3-findings.md",
+          "level": 3,
+          "line": 320
+        },
+        {
+          "heading": "4f. threat-inventory.json",
+          "level": 3,
+          "line": 373
+        },
+        {
+          "heading": "4g. 0-assessment.md",
+          "level": 3,
+          "line": 444
+        },
+        {
+          "heading": "4h. incremental-comparison.html",
+          "level": 3,
+          "line": 516
+        },
+        {
+          "heading": "Phase 5: Verification",
+          "level": 2,
+          "line": 618
+        },
+        {
+          "heading": "5a. Standard Verification",
+          "level": 3,
+          "line": 620
+        },
+        {
+          "heading": "5b. Incremental Verification",
+          "level": 3,
+          "line": 624
+        },
+        {
+          "heading": "5c. Correction Workflow",
+          "level": 3,
+          "line": 637
+        },
+        {
+          "heading": "⛔ Rules Specific to Incremental Analysis",
+          "level": 2,
+          "line": 647
+        },
+        {
+          "heading": "Rule I1: Old Report Assessment Judgments Are Preserved",
+          "level": 3,
+          "line": 651
+        },
+        {
+          "heading": "Rule I2: No Silent Overrides",
+          "level": 3,
+          "line": 661
+        },
+        {
+          "heading": "Rule I3: Previously-Unidentified Must Be Verified",
+          "level": 3,
+          "line": 665
+        },
+        {
+          "heading": "Rule I4: Fixed Must Be Code-Verified",
+          "level": 3,
+          "line": 669
+        },
+        {
+          "heading": "Rule I5: new_in_modified Requires Change Attribution",
+          "level": 3,
+          "line": 673
+        },
+        {
+          "heading": "Rule I6: Do Not Delete Baseline Worktree",
+          "level": 3,
+          "line": 677
+        },
+        {
+          "heading": "Rule I7: Change Status Consistency",
+          "level": 3,
+          "line": 681
+        },
+        {
+          "heading": "Rule I8: Carry Forward, Don't Copy",
+          "level": 3,
+          "line": 689
+        },
+        {
+          "heading": "Summary: Phase-by-Phase Checklist",
+          "level": 2,
+          "line": 699
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 31
+      }
+    }
+  ]
+}

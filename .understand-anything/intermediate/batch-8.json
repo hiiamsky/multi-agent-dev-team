@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "document:.github/skills/threat-model-analyst/references/analysis-principles.md",
+      "type": "document",
+      "name": "analysis-principles.md",
+      "filePath": ".github/skills/threat-model-analyst/references/analysis-principles.md",
+      "summary": "Defines the security analysis methodology including three-step verification rules, exploitability tier classification (T1/T2/T3), evidence-based prerequisite determination, CVSS-to-Tier consistency checks, severity standards (CVSS 4.0, CWE, OWASP Top 10:2025), and technology-specific security checklists for Redis, Milvus, PostgreSQL, Docker, Kubernetes, and more.",
+      "tags": ["documentation", "security", "threat-modeling", "methodology", "checklist"],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.github/skills/threat-model-analyst/references/diagram-conventions.md",
+      "type": "document",
+      "name": "diagram-conventions.md",
+      "filePath": ".github/skills/threat-model-analyst/references/diagram-conventions.md",
+      "summary": "Mandates all Mermaid diagram rules for threat model reports: K8s sidecar co-location (no standalone sidecar nodes), ColorBrewer color palette, DFD and architecture diagram templates with full syntax, sequence diagram conventions, naming conventions for trust boundaries and data flows, and a pre-render checklist.",
+      "tags": ["documentation", "mermaid", "diagram-conventions", "threat-modeling", "kubernetes"],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "type": "document",
+      "name": "incremental-orchestrator.md",
+      "filePath": ".github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "summary": "Orchestrates incremental threat model analysis across five phases: setup/validation with git worktree, baseline inventory skeleton loading, per-component change detection via git diff, generation of 8-9 report files with ID continuity, and dual verification. Includes an HTML comparison dashboard and eight incremental-specific rules for status tracking.",
+      "tags": ["documentation", "workflow", "incremental-analysis", "threat-modeling", "orchestration"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:.github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "target": "document:.github/skills/threat-model-analyst/references/analysis-principles.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:.github/skills/threat-model-analyst/references/incremental-orchestrator.md",
+      "target": "document:.github/skills/threat-model-analyst/references/diagram-conventions.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

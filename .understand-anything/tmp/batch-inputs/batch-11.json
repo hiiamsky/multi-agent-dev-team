@@ -1,0 +1,30 @@
+{
+  "batchIndex": 11,
+  "totalBatches": 21,
+  "files": [
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.csproj",
+      "language": "csproj",
+      "sizeLines": 17,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.Testing.json",
+      "language": "json",
+      "sizeLines": 27,
+      "fileCategory": "config"
+    },
+    {
+      "path": "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    }
+  ],
+  "batchImportData": {
+    "VeggieAlly/src/VeggieAlly.WebAPI/VeggieAlly.WebAPI.csproj": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.Testing.json": [],
+    "VeggieAlly/src/VeggieAlly.WebAPI/appsettings.json": []
+  },
+  "neighborMap": {}
+}
